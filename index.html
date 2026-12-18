@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>智渡 · 适老化 AI 助手 UI 设计稿合集</title>
+  <style>
+    :root {
+      --bg: #eef3f1;
+      --card: #ffffff;
+      --ink: #142e33;
+      --quiet: #435860;
+      --green: #00604f;
+      --mist: #e4f1ed;
+      --line: #d4e0dc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4vw, 34px);
+      letter-spacing: .02em;
+    }
+    .sub {
+      margin: 0;
+      color: var(--quiet);
+      font-size: 16px;
+    }
+    .hero {
+      background: var(--card);
+      border: 1.5px solid #9dc0b6;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 12px 28px -18px rgba(20, 46, 51, .28);
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--mist);
+      color: var(--green);
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .hero h2 {
+      margin: 0 0 8px;
+      font-size: 24px;
+    }
+    .hero p {
+      margin: 0 0 16px;
+      color: var(--quiet);
+    }
+    .preview {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      margin-bottom: 18px;
+      background: #e8eeec;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 0 22px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: transform .15s, background .15s;
+    }
+    .btn:active { transform: scale(.98); }
+    .btn.primary {
+      background: var(--green);
+      color: #fff;
+    }
+    .btn.primary:hover { background: #004c40; }
+    .btn.secondary {
+      background: var(--mist);
+      color: var(--green);
+    }
+    .btn.secondary:hover { background: #d4e8e1; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 20px;
+    }
+    .card p {
+      margin: 0;
+      color: var(--quiet);
+      font-size: 15px;
+      flex: 1;
+    }
+    .thumb {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: #f5f7f6;
+    }
+    footer {
+      margin-top: 32px;
+      color: var(--quiet);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>智渡 · 适老化 AI 助手 UI 设计稿合集</h1>
+      <p class="sub">收录 2026-12-18 连续五轮设计演进与可交互 HTML 原型，全部页面可离线直接点开体验。</p>
+    </header>
+
+    <section class="hero">
+      <span class="badge">最新定稿 · 第 05 版</span>
+      <h2>05 · 适老交互动效版（渡伯陪您办）</h2>
+      <p>首屏采用全身渡伯动态形象与一键持续对话入口，通话及后台切出切换为蓝晶悬浮球；补全高对比双色图标、数字滚轮计时、错峰入场、我的蓝莓、防误触开关、自动朗读与减少动画模式。</p>
+      <a href="./05-%E9%80%82%E8%80%81%E4%BA%A4%E4%BA%92%E5%8A%A8%E6%95%88%E7%89%88/%E6%99%BA%E6%B8%A1%C2%B7%E9%80%82%E8%80%81%E4%BA%A4%E4%BA%92%E4%BA%94%E5%B1%8F%E9%A2%84%E8%A7%88.png" target="_blank" rel="noopener">
+        <img class="preview" src="./05-%E9%80%82%E8%80%81%E4%BA%A4%E4%BA%92%E5%8A%A8%E6%95%88%E7%89%88/%E6%99%BA%E6%B8%A1%C2%B7%E9%80%82%E8%80%81%E4%BA%A4%E4%BA%92%E4%BA%94%E5%B1%8F%E9%A2%84%E8%A7%88.png" alt="智渡适老交互五屏预览">
+      </a>
+      <div class="actions">
+        <a class="btn primary" href="./05-%E9%80%82%E8%80%81%E4%BA%A4%E4%BA%92%E5%8A%A8%E6%95%88%E7%89%88/%E6%99%BA%E6%B8%A1%C2%B7%E6%B8%A1%E4%BC%AF%E9%99%AA%E6%82%A8%E5%8A%9E.html">打开最新交互原型</a>
+        <a class="btn secondary" href="./05-%E9%80%82%E8%80%81%E4%BA%A4%E4%BA%92%E5%8A%A8%E6%95%88%E7%89%88/%E6%99%BA%E6%B8%A1%C2%B7%E9%80%82%E8%80%81%E4%BA%A4%E4%BA%92%E4%BA%94%E5%B1%8F%E9%A2%84%E8%A7%88.png">查看五屏大图</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <span class="badge">第 04 版</span>
+        <h3>04 · 全身渡伯与悬浮球</h3>
+        <img class="thumb" src="./04-%E5%85%A8%E8%BA%AB%E6%B8%A1%E4%BC%AF%E4%B8%8E%E6%82%AC%E6%B5%AE%E7%90%83/%E6%99%BA%E6%B8%A1%C2%B7%E9%A6%96%E9%A1%B5%E5%88%B0%E6%82%AC%E6%B5%AE%E5%AF%B9%E8%AF%9D%E4%B8%89%E5%B1%8F%E8%AE%BE%E8%AE%A1.png" alt="全身渡伯与悬浮球三屏设计">
+        <p>确立首页全身渡伯动图与切后台蓝晶悬浮球双形态分工，加入模拟日历页面展示跨应用跟随。</p>
+        <a class="btn secondary" href="./04-%E5%85%A8%E8%BA%AB%E6%B8%A1%E4%BC%AF%E4%B8%8E%E6%82%AC%E6%B5%AE%E7%90%83/%E6%99%BA%E6%B8%A1%C2%B7%E5%85%A8%E8%BA%AB%E6%B8%A1%E4%BC%AF%E4%B8%8E%E6%82%AC%E6%B5%AE%E7%90%83%E4%BA%A4%E4%BA%92%E7%A8%BF.html">打开交互稿</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">第 03 版</span>
+        <h3>03 · 持续语音对话</h3>
+        <img class="thumb" src="./03-%E6%8C%81%E7%BB%AD%E8%AF%AD%E9%9F%B3%E5%AF%B9%E8%AF%9D/%E6%99%BA%E6%B8%A1%C2%B7%E7%82%B9%E4%B8%80%E4%B8%8B%E8%AF%B4%E8%AF%9D.png" alt="持续语音对话首页预览">
+        <p>首屏改为整块点击开启连续通话，答完自动继续听，支持暂停与结束，六项业务收进办事页。</p>
+        <a class="btn secondary" href="./03-%E6%8C%81%E7%BB%AD%E8%AF%AD%E9%9F%B3%E5%AF%B9%E8%AF%9D/%E6%99%BA%E6%B8%A1%C2%B7%E5%92%8C%E6%B8%A1%E4%BC%AF%E8%AF%B4%E8%AF%9D.html">打开交互稿</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">第 02 版</span>
+        <h3>02 · 适老简洁版</h3>
+        <img class="thumb" src="./02-%E9%80%82%E8%80%81%E7%AE%80%E6%B4%81%E7%89%88/%E6%99%BA%E6%B8%A1%C2%B7%E7%AE%80%E6%B4%81%E7%89%88%E4%B8%89%E5%B1%8F%E9%A2%84%E8%A7%88.png" alt="适老简洁版三屏预览">
+        <p>参照工信部适老化规范去掉多余装饰，用直观图标配四字功能名，突出防骗练习与检查手机入口。</p>
+        <a class="btn secondary" href="./02-%E9%80%82%E8%80%81%E7%AE%80%E6%B4%81%E7%89%88/%E6%99%BA%E6%B8%A1%C2%B7%E9%80%82%E8%80%81%E7%AE%80%E6%B4%81%E7%89%88.html">打开交互稿</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">第 01 版</span>
+        <h3>01 · 清晨渡口 UI</h3>
+        <img class="thumb" src="./01-%E6%B8%85%E6%99%A8%E6%B8%A1%E5%8F%A3UI/%E6%99%BA%E6%B8%A1%C2%B7%E5%8A%9E%E4%BA%8B%E3%80%81%E9%98%B2%E9%AA%97%E4%B8%8E%E6%89%8B%E6%9C%BA%E6%80%A5%E6%95%91.png" alt="清晨渡口三屏预览">
+        <p>暖米白、松柏绿与陶土橙基调奠定，完成渡伯 3D 悬浮球面部精修与可旋转查看的网页预览。</p>
+        <a class="btn secondary" href="./01-%E6%B8%85%E6%99%A8%E6%B8%A1%E5%8F%A3UI/%E6%99%BA%E6%B8%A1%C2%B7%E6%B8%85%E6%99%A8%E6%B8%A1%E5%8F%A3%E4%BA%A4%E4%BA%92%E9%A2%84%E8%A7%88.html">打开交互稿</a>
+      </article>
+    </section>
+
+    <footer>
+      说明：本仓库仅包含 UI 设计稿、交互原型与前端演示资源。语音对话、设备检查与跨应用悬浮窗均为交互演示，不连接后台服务，不申请系统权限。
+    </footer>
+  </div>
+</body>
+</html>

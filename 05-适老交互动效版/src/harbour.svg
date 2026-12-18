@@ -1,0 +1,23 @@
+<svg class="river" viewBox="0 0 400 416" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#acd7cd"/><stop offset="1" stop-color="#ebf6e6"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#85b7ab"/><stop offset="1" stop-color="#d7e9d6"/></linearGradient>
+ <g id="roof"><path d="M0 2h25v15H0z" fill="#fff8dc"/><path d="M-4 4L2-3H21L29 4Z" fill="#476968"/><path d="M4 7h4v6H4zm6 0h4v6h-4zm7 0h4v10h-4z" fill="#916947"/></g>
+ <g id="leaf"><path d="M0 0Q-16-26-10-46C0-36 3-23 0 0" fill="#427658"/><path d="M0 0Q-7-29 12-41Q13-17 0 0" fill="#659163"/><path d="M0 0Q3-24 30-23Q18-6 0 0" fill="#98aa53"/></g>
+</defs>
+<circle cx="333" cy="83" r="29" fill="#ffc467"/>
+<path fill="#fffdf0" d="M287 94q4-8 18-7q16-13 28 3q18-3 29 4zm-292 12q17-12 30-9q16-16 34 0q16-1 24 9z"/>
+<path fill="#c4dfcf" d="M0 137Q32 155 71 189Q113 210 167 174Q201 135 230 157Q256 167 295 133Q318 109 348 144Q374 153 400 100V251H0Z"/>
+<path fill="url(#hill)" d="M0 161Q58 174 94 215L223 212Q259 217 307 166Q323 151 351 175Q368 177 400 141V237H0Z"/>
+<path fill="#679e91" d="M0 180Q35 187 47 202T136 236H0ZM259 229Q290 194 326 203Q357 203 400 160V237Z"/>
+<path fill="url(#water)" d="M0 233H400V416H0Z"/>
+<path d="M0 229L60 221L102 233L0 238M287 231L400 216V238H341Z" fill="#47877b"/>
+<g transform="translate(350 203)"><use href="#roof"/><use href="#roof" x="28" y="2"/><use href="#roof" x="-20" y="10"/><use href="#roof" x="8" y="10"/></g>
+<path fill="#f6eee0" stroke="#789583" stroke-width="2" fill-rule="evenodd" d="M-6 222Q45 190 114 232V238H-6ZM10 237A21 19 0 0 1 52 237ZM62 237A12 12 0 0 1 86 237Z"/>
+<g stroke="#fffdf2" stroke-linecap="round" fill="none"><path stroke-width="2" d="M0 246h68m-32 11h18m262-15h62m-37 13h63M8 298h117m191 10h63M4 321h36m298 7h56"/><path d="M27 280h33m-65-6h31m344 5h31m-81 10h36M0 333h80"/></g>
+<path fill="#714d30" d="M334 278Q371 281 387 275L375 284H346Z"/><path fill="#fff9da" d="M356 276L368 242V276ZM371 253L381 274H371Z"/>
+<path fill="#e4c79e" d="M74 332H326L475 416H-75Z"/><g fill="none" stroke="#ba9567" stroke-width="2"><path d="M45 348H355M9 368H391M0 393H400"/><path stroke-width=".8" d="M112 332L34 416M277 332L356 416M83 357h49m118 47h62m-233-13h65m198-14h35"/></g>
+<ellipse cx="193" cy="361" rx="118" ry="12" fill="#71552d" opacity=".16"/>
+<g><use href="#leaf" transform="translate(9 380) scale(1.7)"/><use href="#leaf" transform="translate(381 392) scale(-1.3 1.6)"/><use href="#leaf" transform="translate(35 402) rotate(18)"/><use href="#leaf" transform="translate(397 419) scale(-2 1.5)"/></g>
+<g fill="#45656a"><path d="M24 61Q36 57 44 66Q44 53 61 49Q49 57 46 72Q36 63 24 61ZM54 81Q59 77 68 84Q70 76 80 75Q71 81 69 89Z"/></g>
+</svg>

@@ -1,0 +1,19 @@
+.conversation{display:flex;flex-direction:column;align-items:center;overflow:hidden}
+[data-screen=home] .page{height:100%;padding:0}
+[data-screen=call] .page{padding:0 14px 14px}
+[data-icon]{display:flex;align-items:center;flex:none}
+.taskIcon [data-icon]{display:block}
+[data-big=true] .callHead .bars{display:none}
+[data-big=true] .heading{gap:6px;padding-inline:10px}
+[data-big=true] .heading button,[data-big=true] .bar button,[data-big=true] .callTop button,[data-big=true] .calendar .link{font-size:.82em;padding:0 10px;min-height:42px}
+[data-big=true] .heading b{font-size:1.02em}
+[data-big=true] .callTop{font-size:.84em}
+[data-big=true] .statusline{grid-template-columns:1fr}
+[data-big=true] .statusline button{grid-area:auto}
+[data-big=true] .tiles button{font-size:.98em}
+[data-big=true] .adjust{font-size:.88em}
+[data-big=true] .switch{font-size:.8em}
+[data-big=true] .bubbleMenu{font-size:20px}
+article.leftSide .callHead{padding:14px 8px 18px 86px}
+article.leftSide .bars{display:none}
+@media(max-width:480px){.calendar{inset:0}}
