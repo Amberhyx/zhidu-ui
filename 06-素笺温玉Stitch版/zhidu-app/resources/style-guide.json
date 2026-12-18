@@ -1,0 +1,63 @@
+{
+  "designSystem": "Zhidu Tactile Linen (智渡 · 素笺温玉)",
+  "projectId": "6172695027314817130",
+  "source": "Extracted from .stitch/designs/*.html tailwind.config and reconciled with verified DESIGN.md tokens",
+  "theme": {
+    "colors": {
+      "canvas": "#F6F2EA",
+      "card": "#FDFBF7",
+      "pebble": "#EBE5D9",
+      "hairline": "#D6CEC0",
+      "ink": "#1F1D1A",
+      "stone": "#4F4A43",
+      "jade": "#1B5E4A",
+      "jade-press": "#103D2F",
+      "jade-tint": "#E1ECE7",
+      "cinnabar": "#A63426",
+      "cinnabar-tint": "#F6E6E3",
+      "hc-canvas": "#FFFFFF",
+      "hc-surface": "#F7F5F0",
+      "hc-pebble": "#EBE7DF",
+      "hc-ink": "#111111",
+      "hc-stone": "#2E2B26",
+      "hc-jade": "#0F4636",
+      "hc-jade-tint": "#E6F2EE",
+      "hc-cinnabar": "#8E1F14",
+      "hc-cinnabar-tint": "#FBEAE7",
+      "stitch-extracted": {
+        "primary": "#004534",
+        "primary-container": "#1b5e4a",
+        "surface": "#fdf9f1",
+        "surface-container": "#f1ede5",
+        "surface-container-high": "#ece8e0",
+        "on-surface": "#1c1c17",
+        "on-surface-variant": "#404944",
+        "secondary-container": "#cee9dc",
+        "tertiary": "#79130a"
+      }
+    },
+    "typography": {
+      "sans": [
+        "Noto Sans SC",
+        "PingFang SC",
+        "Hiragino Sans GB",
+        "Microsoft YaHei",
+        "sans-serif"
+      ],
+      "baseFontSizeRange": "18px-26px",
+      "defaultBaseFontSize": "20px",
+      "minAllowedTextSize": "16px"
+    },
+    "borderRadius": {
+      "card": "1.35rem",
+      "key": "1.375rem",
+      "pill": "9999px"
+    },
+    "spacing": {
+      "margin": "1.25rem",
+      "gutter": "1rem",
+      "touch-min": "3.25rem",
+      "nav-height": "4.875rem"
+    }
+  }
+}

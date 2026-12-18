@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>智渡 · 和渡伯说话</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-dim": "#dddad2",
+            "surface-container-high": "#ece8e0",
+            "on-error": "#ffffff",
+            "on-surface-variant": "#404944",
+            "surface-variant": "#e6e2da",
+            "on-tertiary-container": "#ffb5aa",
+            "tertiary": "#79130a",
+            "secondary-fixed": "#cee9dc",
+            "tertiary-fixed-dim": "#ffb4a8",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed": "#002117",
+            "on-primary-fixed-variant": "#06513e",
+            "surface-tint": "#286955",
+            "error": "#ba1a1a",
+            "on-secondary-fixed": "#082018",
+            "surface-container": "#f1ede5",
+            "outline-variant": "#bfc9c3",
+            "inverse-on-surface": "#f4f0e8",
+            "error-container": "#ffdad6",
+            "primary": "#004534",
+            "tertiary-container": "#9a2b1e",
+            "on-secondary-fixed-variant": "#344b42",
+            "surface-bright": "#fdf9f1",
+            "surface-container-highest": "#e6e2da",
+            "primary-container": "#1b5e4a",
+            "on-secondary": "#ffffff",
+            "inverse-primary": "#93d4ba",
+            "inverse-surface": "#31302b",
+            "on-tertiary-fixed": "#410000",
+            "secondary-fixed-dim": "#b2ccc0",
+            "outline": "#707974",
+            "primary-fixed": "#aef0d6",
+            "on-secondary-container": "#52695f",
+            "on-background": "#1c1c17",
+            "background": "#fdf9f1",
+            "surface": "#fdf9f1",
+            "on-primary": "#ffffff",
+            "on-surface": "#1c1c17",
+            "secondary": "#4c6359",
+            "on-error-container": "#93000a",
+            "primary-fixed-dim": "#93d4ba",
+            "on-tertiary-fixed-variant": "#881e13",
+            "surface-container-low": "#f7f3eb",
+            "on-primary-container": "#94d5bc",
+            "secondary-container": "#cee9dc",
+            "tertiary-fixed": "#ffdad4"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1rem",
+            "space-sm": "0.75rem",
+            "margin": "1.25rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.375rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "body-md": ["\"Noto Sans, sans-serif\""],
+            "body-sm": ["\"Noto Sans, sans-serif\""],
+            "headline-sm": ["\"Noto Sans, sans-serif\""],
+            "label-lg": ["\"Noto Sans, sans-serif\""],
+            "label-sm": ["\"Noto Sans, sans-serif\""],
+            "headline-lg": ["\"Noto Sans, sans-serif\""],
+            "label-md": ["\"Noto Sans, sans-serif\""],
+            "headline-md": ["\"Noto Sans, sans-serif\""],
+            "body-lg": ["\"Noto Sans, sans-serif\""]
+          },
+          "fontSize": {
+            "body-md": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "body-sm": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "1.45", "fontWeight": "650" }],
+            "label-lg": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "label-sm": ["17px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "headline-lg": ["32px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "label-md": ["18px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "body-lg": ["24px", { "lineHeight": "1.6", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: "Noto Sans SC", "Noto Sans", sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    @keyframes wavePulse {
+      0%, 100% { transform: scaleY(0.45); opacity: 0.65; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+    .wave-bar {
+      animation: wavePulse 1.2s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .wave-bar:nth-child(2) { animation-delay: 0.15s; }
+    .wave-bar:nth-child(3) { animation-delay: 0.3s; }
+    .wave-bar:nth-child(4) { animation-delay: 0.45s; }
+    .wave-bar:nth-child(5) { animation-delay: 0.2s; }
+    .paused-wave .wave-bar {
+      animation: none;
+      transform: scaleY(0.35);
+      opacity: 0.4;
+    }
+    .tactile-btn-secondary {
+      border-bottom: 3px solid #bfc9c3;
+    }
+    .tactile-btn-danger {
+      border-bottom: 3px solid #79130a;
+    }
+    .tactile-btn-secondary:active,
+    .tactile-btn-danger:active {
+      transform: translateY(2px);
+      border-bottom-width: 1px;
+    }
+    button:focus-visible {
+      outline: 3px solid #1b5e4a;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col justify-between max-w-md mx-auto relative overflow-x-hidden">
+<!-- 1. 顶部通话栏 (Top Call Bar) -->
+<header class="bg-surface-container-low px-margin py-space-sm flex sticky top-0 z-30 flex-col gap-2.5"><div class="flex items-center justify-between gap-2"><h1 class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight whitespace-nowrap">和渡伯说话</h1><button class="min-h-[52px] px-3.5 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center gap-1.5 active:translate-y-[2px] transition-transform duration-150 whitespace-nowrap shrink-0" onclick="readAllAloud()" type="button"><span class="material-symbols-outlined text-[22px]" data-icon="volume_up">volume_up</span><span>读给我听</span></button></div><div class="flex items-center justify-between gap-2"><div aria-label="通话时长" class="tabular-nums font-label-md text-label-md text-primary bg-secondary-container px-3 py-1 rounded-full shrink-0" id="call-timer">00:13</div><button class="min-h-[52px] px-3 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md border border-outline-variant active:translate-y-[2px] transition-transform duration-150 whitespace-nowrap shrink-0" onclick="showToast('已为您切到后台，渡伯继续陪着您')" type="button">切到后台</button></div></header>
+<!-- 主内容区 -->
+<main class="flex-1 flex flex-col px-margin pt-space-sm pb-space-md gap-4 overflow-y-auto">
+<!-- 2. 语音状态行 (Voice Status Row) -->
+<section class="bg-surface-container rounded-xl border border-outline-variant px-4 py-3 flex items-center justify-between gap-3" id="voice-status-card">
+<div class="flex items-center gap-3.5">
+<div aria-hidden="true" class="flex items-center gap-1 h-8 px-1" id="wave-container">
+<span class="wave-bar w-1.5 h-4 bg-primary rounded-full"></span>
+<span class="wave-bar w-1.5 h-7 bg-primary rounded-full"></span>
+<span class="wave-bar w-1.5 h-5 bg-primary rounded-full"></span>
+<span class="wave-bar w-1.5 h-8 bg-primary rounded-full"></span>
+<span class="wave-bar w-1.5 h-4 bg-primary rounded-full"></span>
+</div>
+<p class="font-headline-sm text-headline-sm text-primary font-semibold" id="voice-status-text">
+          我在听，您慢慢说
+        </p>
+</div>
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary-fixed shrink-0 bg-surface-container-lowest">
+<img alt="渡伯头像" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5VfUmGFBr0tKzkx6XoVcuLC7L5FcfF-koBHllWXaWfoZk0o41cRapo9sPOhTi5pw8p3xFv8xpgUzKTJMNh3a9MxntLN7FbNoyweGYY2FCb9QiIQ8oPOvmGSI7JLWzPhyD_830Pr9dOsMUEUNHeblYGcOl_JGhwwAORmT28VqGyKSNPmfj797Z76bwxrdQqK09LRIHmY0qfFyBuNSmXFTO90wMDOhS1v64nA78Gj-NRY4cdYME332dXFN8f5TFhQ"/>
+</div>
+</section>
+<!-- 3. 对话记录区 (Conversation Transcript Area) -->
+<section aria-label="对话记录" class="flex-1 flex flex-col gap-3.5 py-1">
+<!-- 用户气泡（右对齐） -->
+<div class="flex items-end justify-end gap-2">
+<button aria-label="朗读：我想去医院挂号" class="min-w-[52px] min-h-[52px] px-2.5 rounded-full bg-surface-container-high text-on-surface-variant flex flex-col items-center justify-center shrink-0 active:translate-y-[2px] transition-transform" onclick="readMessage('我想去医院挂号。')" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="volume_up">volume_up</span>
+<span class="text-[12px] font-semibold leading-none mt-0.5">朗读</span>
+</button>
+<div class="bg-primary text-on-primary rounded-xl rounded-br-sm px-4 py-3 max-w-[78%]">
+<p class="font-body-md text-body-md">我想去医院挂号。</p>
+</div>
+</div>
+<!-- 渡伯气泡（左对齐） -->
+<div class="flex items-end justify-start gap-2">
+<div class="bg-surface-container-lowest text-on-surface border border-outline-variant rounded-xl rounded-bl-sm px-4 py-3 max-w-[78%]">
+<p class="font-body-md text-body-md">您想挂哪家医院的号？</p>
+</div>
+<button aria-label="朗读：您想挂哪家医院的号" class="min-w-[52px] min-h-[52px] px-2.5 rounded-full bg-surface-container-high text-primary flex flex-col items-center justify-center shrink-0 active:translate-y-[2px] transition-transform" onclick="readMessage('您想挂哪家医院的号？')" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="volume_up">volume_up</span>
+<span class="text-[12px] font-semibold leading-none mt-0.5">朗读</span>
+</button>
+</div>
+<!-- 用户气泡（右对齐） -->
+<div class="flex items-end justify-end gap-2">
+<button aria-label="朗读：中心医院" class="min-w-[52px] min-h-[52px] px-2.5 rounded-full bg-surface-container-high text-on-surface-variant flex flex-col items-center justify-center shrink-0 active:translate-y-[2px] transition-transform" onclick="readMessage('中心医院。')" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="volume_up">volume_up</span>
+<span class="text-[12px] font-semibold leading-none mt-0.5">朗读</span>
+</button>
+<div class="bg-primary text-on-primary rounded-xl rounded-br-sm px-4 py-3 max-w-[78%]">
+<p class="font-body-md text-body-md">中心医院。</p>
+</div>
+</div>
+<!-- 渡伯气泡（左对齐） -->
+<div class="flex items-end justify-start gap-2">
+<div class="bg-surface-container-lowest text-on-surface border border-outline-variant rounded-xl rounded-bl-sm px-4 py-3 max-w-[78%]">
+<p class="font-body-md text-body-md">好，我陪您一步步挂，最后一步您自己点确认。</p>
+</div>
+<button aria-label="朗读：好，我陪您一步步挂，最后一步您自己点确认" class="min-w-[52px] min-h-[52px] px-2.5 rounded-full bg-surface-container-high text-primary flex flex-col items-center justify-center shrink-0 active:translate-y-[2px] transition-transform" onclick="readMessage('好，我陪您一步步挂，最后一步您自己点确认。')" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="volume_up">volume_up</span>
+<span class="text-[12px] font-semibold leading-none mt-0.5">朗读</span>
+</button>
+</div>
+</section>
+<!-- 4. 快捷回复与兜底提示 (Quick Replies & Fallback Note) -->
+<section class="flex flex-col gap-2.5 pt-1">
+<div class="flex flex-wrap items-center gap-2.5">
+<button class="min-h-[52px] px-4 rounded-full bg-secondary-container text-on-secondary-fixed font-label-md text-label-md border border-outline-variant active:translate-y-[2px] transition-transform" onclick="showToast('渡伯正在为您再说一遍')" type="button">
+          再说一遍
+        </button>
+<button class="min-h-[52px] px-4 rounded-full bg-secondary-container text-on-secondary-fixed font-label-md text-label-md border border-outline-variant active:translate-y-[2px] transition-transform" onclick="showToast('正在为您打开中心医院指路')" type="button">
+          帮我指路
+        </button>
+<button class="min-h-[52px] px-4 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md border border-outline-variant active:translate-y-[2px] transition-transform" onclick="showToast('已为您切换为打字输入')" type="button">
+          改用打字
+        </button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        演示中，点消息可以听朗读；语音不可用时可改用打字
+      </p>
+</section>
+</main>
+<!-- 5. 底部实体双按键 (Bottom Dual Call Keys) -->
+<footer class="bg-surface-container-low px-margin py-space-sm sticky bottom-0 z-30">
+<div class="grid grid-cols-2 gap-3.5">
+<button class="tactile-btn-secondary min-h-[64px] rounded-[22px] bg-surface-container-high text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 border border-outline-variant transition-transform duration-150" id="pause-btn" onclick="togglePause()" type="button">
+<span class="material-symbols-outlined text-[26px]" data-icon="pause" id="pause-icon">pause</span>
+<span id="pause-label">暂停</span>
+</button>
+<button class="tactile-btn-danger min-h-[64px] rounded-[22px] bg-tertiary-container text-on-tertiary font-label-lg text-label-lg flex items-center justify-center gap-2 transition-transform duration-150" onclick="endCall()" type="button">
+<span class="material-symbols-outlined text-[26px]" data-icon="call_end">call_end</span>
+<span>结束对话</span>
+</button>
+</div>
+</footer>
+<!-- 轻提示 (Toast) -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-5 py-3 rounded-xl font-body-sm text-body-sm opacity-0 pointer-events-none transition-opacity duration-200 z-50 whitespace-nowrap" id="toast">
+</div>
+<script>
+    let seconds = 12;
+    let isPaused = false;
+
+    const timerEl = document.getElementById('call-timer');
+    const waveContainer = document.getElementById('wave-container');
+    const statusText = document.getElementById('voice-status-text');
+    const pauseIcon = document.getElementById('pause-icon');
+    const pauseLabel = document.getElementById('pause-label');
+    const toastEl = document.getElementById('toast');
+    let toastTimer;
+
+    setInterval(() => {
+      if (!isPaused) {
+        seconds++;
+        const mins = String(Math.floor(seconds / 60)).padStart(2, '0');
+        const secs = String(seconds % 60).padStart(2, '0');
+        timerEl.textContent = `${mins}:${secs}`;
+      }
+    }, 1000);
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.remove('opacity-0');
+      toastEl.classList.add('opacity-100');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastEl.classList.remove('opacity-100');
+        toastEl.classList.add('opacity-0');
+      }, 2400);
+    }
+
+    function togglePause() {
+      isPaused = !isPaused;
+      if (isPaused) {
+        waveContainer.classList.add('paused-wave');
+        statusText.textContent = '已暂停，点“继续”接着聊';
+        pauseIcon.textContent = 'play_arrow';
+        pauseLabel.textContent = '继续';
+        showToast('已暂停语音对话');
+      } else {
+        waveContainer.classList.remove('paused-wave');
+        statusText.textContent = '我在听，您慢慢说';
+        pauseIcon.textContent = 'pause';
+        pauseLabel.textContent = '暂停';
+        showToast('已继续语音对话');
+      }
+    }
+
+    function readMessage(text) {
+      showToast('正在朗读：' + text);
+    }
+
+    function readAllAloud() {
+      showToast('正在为您朗读当前对话内容');
+    }
+
+    function endCall() {
+      showToast('已结束本次对话');
+    }
+  </script>
+</body></html>

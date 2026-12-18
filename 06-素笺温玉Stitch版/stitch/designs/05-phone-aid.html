@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>智渡 · 手机急救</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary": "#ffffff",
+            "surface-dim": "#dddad2",
+            "error-container": "#ffdad6",
+            "inverse-surface": "#31302b",
+            "secondary-fixed": "#cee9dc",
+            "primary-container": "#1b5e4a",
+            "on-primary-container": "#94d5bc",
+            "on-secondary-fixed": "#082018",
+            "on-error-container": "#93000a",
+            "tertiary-fixed": "#ffdad4",
+            "on-primary-fixed-variant": "#06513e",
+            "surface-bright": "#fdf9f1",
+            "on-surface": "#1c1c17",
+            "on-secondary-container": "#52695f",
+            "primary-fixed": "#aef0d6",
+            "inverse-primary": "#93d4ba",
+            "primary": "#004534",
+            "secondary-fixed-dim": "#b2ccc0",
+            "surface-container-low": "#f7f3eb",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#ffb4a8",
+            "surface-variant": "#e6e2da",
+            "on-surface-variant": "#404944",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#f1ede5",
+            "on-tertiary-fixed": "#410000",
+            "on-error": "#ffffff",
+            "on-tertiary-container": "#ffb5aa",
+            "error": "#ba1a1a",
+            "tertiary-container": "#9a2b1e",
+            "on-primary-fixed": "#002117",
+            "surface": "#fdf9f1",
+            "on-background": "#1c1c17",
+            "surface-container-high": "#ece8e0",
+            "background": "#fdf9f1",
+            "secondary-container": "#cee9dc",
+            "surface-tint": "#286955",
+            "tertiary": "#79130a",
+            "surface-container-highest": "#e6e2da",
+            "outline": "#707974",
+            "inverse-on-surface": "#f4f0e8",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed-variant": "#881e13",
+            "primary-fixed-dim": "#93d4ba",
+            "outline-variant": "#bfc9c3",
+            "on-secondary-fixed-variant": "#344b42",
+            "secondary": "#4c6359"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "margin": "1.25rem",
+            "space-xs": "0.375rem",
+            "space-sm": "0.75rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "label-sm": ["\"Noto Sans, sans-serif\""],
+            "headline-sm": ["\"Noto Sans, sans-serif\""],
+            "headline-md": ["\"Noto Sans, sans-serif\""],
+            "body-sm": ["\"Noto Sans, sans-serif\""],
+            "body-md": ["\"Noto Sans, sans-serif\""],
+            "label-md": ["\"Noto Sans, sans-serif\""],
+            "label-lg": ["\"Noto Sans, sans-serif\""],
+            "body-lg": ["\"Noto Sans, sans-serif\""],
+            "headline-lg": ["\"Noto Sans, sans-serif\""]
+          },
+          "fontSize": {
+            "label-sm": ["17px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "1.45", "fontWeight": "650" }],
+            "headline-md": ["28px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "body-sm": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "body-md": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "label-md": ["18px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "label-lg": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "body-lg": ["24px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-lg": ["32px", { "lineHeight": "1.35", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: "Noto Sans SC", "Noto Sans", sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    button:focus-visible, a:focus-visible {
+      outline: 3px solid #1b5e4a;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface min-h-screen flex flex-col">
+<!-- 1. 顶部栏 -->
+<header class="sticky top-0 z-40 bg-surface w-full px-margin py-space-sm">
+<div class="max-w-lg mx-auto flex items-center justify-between gap-2">
+<!-- 左侧「返回」按钮 -->
+<button aria-label="返回上一页" class="min-h-[52px] px-3 rounded-xl flex items-center gap-1.5 text-on-surface hover:bg-surface-container active:translate-y-[2px] transition-transform duration-150 shrink-0" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+<span class="font-label-md text-label-md">返回</span>
+</button>
+<!-- 标题「手机急救」 -->
+<h1 class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight truncate">手机急救</h1>
+<!-- 右侧操作组：「重新检查」+「读给我听」 -->
+<div class="flex items-center gap-2 shrink-0">
+<button class="min-h-[52px] px-3.5 rounded-full bg-surface-container-high text-on-surface border border-outline-variant flex items-center gap-1.5 hover:bg-surface-container-highest active:translate-y-[2px] transition-transform duration-150" id="recheck-btn" onclick="handleRecheck()" type="button">
+<span class="material-symbols-outlined text-primary" data-icon="refresh">refresh</span>
+<span class="font-label-sm text-label-sm whitespace-nowrap">重新检查</span>
+</button>
+<button class="min-h-[52px] px-3.5 rounded-full bg-secondary-container text-on-secondary-fixed flex items-center gap-1.5 hover:bg-secondary-fixed-dim active:translate-y-[2px] transition-transform duration-150" onclick="speakText('手机急救页面。当前网络正常，媒体已静音，手机读屏未开启。')" type="button">
+<span class="material-symbols-outlined text-primary" data-icon="volume_up">volume_up</span>
+<span class="font-label-sm text-label-sm whitespace-nowrap">读给我听</span>
+</button>
+</div>
+</div>
+</header>
+<!-- 主内容区 -->
+<main class="flex-1 w-full max-w-lg mx-auto px-margin py-space-md flex flex-col gap-space-md pb-space-xl">
+<!-- 2. 渡伯安心提示条 -->
+<section aria-label="渡伯安心提示" class="bg-surface rounded-xl border border-outline-variant px-space-md py-space-sm flex items-center gap-space-md">
+<div class="w-14 h-14 rounded-full overflow-hidden border border-outline-variant shrink-0 bg-surface-container">
+<img alt="渡伯头像" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmZHe-7e26F9oc4zMMnJYjKhspyvu4U6lRgAswUgyDsCpt8kUnTansVWKjnSY5a2OO86bfHQOTaNxHz29lUexnHAIzdIItq8irzVQVv1nnKFEM-EYlGJwtBED7-5Lm6N2uIENEsZMD4tmvNdIZNjGLG8TYxIJFuTM1KYzRKsAaFlNw76A5ok_Wnl3jkrHReFTdgjjPg0zVemviu5RRB3kn6d4zo0FRkG8o_xgh6aPG0u1K1a8kSpefsWvxlpBixg"/>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface font-medium">
+        渡伯只帮您看状态，设置由您自己调
+      </p>
+</section>
+<!-- 3. 诊断区块 1（网络） -->
+<section aria-label="网络状态诊断" class="bg-surface rounded-xl border border-outline-variant p-space-md flex flex-col gap-space-sm">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary" data-icon="wifi">wifi</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+            Wi‑Fi 已开启 · 可以上网
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            当前网络正常，可正常使用语音和挂号
+          </p>
+</div>
+</div>
+<div class="pt-space-xs">
+<button class="w-full min-h-[56px] px-space-md rounded-xl bg-surface-container-high text-on-surface border border-outline-variant border-b-[3px] border-b-outline flex items-center justify-center gap-2 hover:bg-surface-container-highest active:translate-y-[2px] transition-transform duration-150" onclick="showToast('正在为您打开系统 Wi-Fi 设置…')" type="button">
+<span class="material-symbols-outlined text-on-surface" data-icon="settings">settings</span>
+<span class="font-label-lg text-label-lg">去看 Wi‑Fi 设置</span>
+</button>
+</div>
+</section>
+<!-- 4. 诊断区块 2（媒体音量） -->
+<section aria-label="媒体音量诊断" class="bg-surface rounded-xl border border-outline-variant p-space-md flex flex-col gap-space-sm">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-tertiary" data-icon="volume_off">volume_off</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+            媒体已静音 · 0 格，最高 15 格
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            来电和闹钟音量另外调
+          </p>
+</div>
+</div>
+<div class="pt-space-xs flex items-center gap-3">
+<button class="flex-1 min-h-[56px] px-space-md rounded-xl bg-surface-container-high text-on-surface border border-outline-variant border-b-[3px] border-b-outline flex items-center justify-center gap-2 hover:bg-surface-container-highest active:translate-y-[2px] transition-transform duration-150" onclick="showToast('正在为您打开系统音量调节…')" type="button">
+<span class="material-symbols-outlined text-on-surface" data-icon="tune">tune</span>
+<span class="font-label-lg text-label-lg">去调媒体音量</span>
+</button>
+<button class="min-h-[56px] px-4 rounded-full bg-secondary-container text-on-secondary-fixed flex items-center justify-center gap-1.5 hover:bg-secondary-fixed-dim active:translate-y-[2px] transition-transform duration-150 shrink-0" onclick="speakText('媒体已静音，当前 0 格，最高 15 格。来电和闹钟音量另外调。')" type="button">
+<span class="material-symbols-outlined text-primary" data-icon="volume_up">volume_up</span>
+<span class="font-label-md text-label-md whitespace-nowrap">读给我听</span>
+</button>
+</div>
+</section>
+<!-- 5. 诊断区块 3（手机读屏） -->
+<section aria-label="手机读屏诊断" class="bg-surface rounded-xl border border-outline-variant p-space-md flex flex-col gap-space-sm">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="accessibility_new">accessibility_new</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+            手机读屏 · 触摸探索未开启
+          </h2>
+</div>
+</div>
+<div class="pt-space-xs">
+<button class="w-full min-h-[56px] px-space-md rounded-xl bg-surface-container-high text-on-surface border border-outline-variant border-b-[3px] border-b-outline flex items-center justify-center gap-2 hover:bg-surface-container-highest active:translate-y-[2px] transition-transform duration-150" onclick="showToast('正在为您打开系统无障碍与读屏设置…')" type="button">
+<span class="material-symbols-outlined text-on-surface" data-icon="visibility">visibility</span>
+<span class="font-label-lg text-label-lg">去系统查看读屏</span>
+</button>
+</div>
+</section>
+<!-- 6. 底部安全退路 -->
+<section aria-label="安全退路" class="pt-space-sm flex flex-col items-center gap-space-md">
+<button class="w-full min-h-[64px] px-space-lg rounded-xl bg-primary-container text-on-primary border-b-[3px] border-on-primary-fixed flex items-center justify-center gap-2.5 hover:bg-primary active:translate-y-[2px] transition-transform duration-150" onclick="showToast('已安全退回手机桌面')" type="button">
+<span class="material-symbols-outlined text-on-primary" data-icon="exit_to_app">exit_to_app</span>
+<span class="font-label-lg text-label-lg font-bold">安全退回桌面</span>
+</button>
+<a class="min-h-[52px] px-space-md rounded-xl flex items-center justify-center gap-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container active:translate-y-[2px] transition-transform duration-150" href="#" onclick="showToast('正在回到智渡首页…'); return false;">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md">回到首页</span>
+</a>
+</section>
+</main>
+<!-- 轻量反馈提示条 -->
+<div aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-inverse-surface text-inverse-on-surface px-5 py-3 rounded-full font-body-sm text-body-sm whitespace-nowrap" id="toast" role="status">
+</div>
+<script>
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2600);
+    }
+
+    function handleRecheck() {
+      const btn = document.getElementById('recheck-btn');
+      const icon = btn.querySelector('.material-symbols-outlined');
+      icon.classList.add('animate-spin');
+      showToast('正在重新检查手机状态…');
+      setTimeout(() => {
+        icon.classList.remove('animate-spin');
+        showToast('检查完成，状态已更新');
+      }, 800);
+    }
+
+    function speakText(text) {
+      showToast('正在为您朗读…');
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'zh-CN';
+        utterance.rate = 0.85;
+        window.speechSynthesis.speak(utterance);
+      }
+    }
+  </script>
+</body></html>

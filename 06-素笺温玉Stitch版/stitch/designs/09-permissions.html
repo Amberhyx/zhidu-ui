@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>智渡 - 权限说明</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans,+sans-serif:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed-dim": "#93d4ba",
+            "surface-container-lowest": "#ffffff",
+            "error": "#ba1a1a",
+            "inverse-on-surface": "#f4f0e8",
+            "surface-container": "#f1ede5",
+            "surface": "#fdf9f1",
+            "on-error-container": "#93000a",
+            "on-primary-container": "#94d5bc",
+            "tertiary-fixed": "#ffdad4",
+            "on-primary-fixed": "#002117",
+            "tertiary-container": "#9a2b1e",
+            "on-primary-fixed-variant": "#06513e",
+            "on-error": "#ffffff",
+            "on-primary": "#ffffff",
+            "primary": "#004534",
+            "surface-container-highest": "#e6e2da",
+            "error-container": "#ffdad6",
+            "surface-variant": "#e6e2da",
+            "secondary": "#4c6359",
+            "on-secondary-container": "#52695f",
+            "primary-fixed": "#aef0d6",
+            "inverse-primary": "#93d4ba",
+            "on-tertiary-fixed-variant": "#881e13",
+            "on-surface": "#1c1c17",
+            "surface-container-low": "#f7f3eb",
+            "surface-dim": "#dddad2",
+            "surface-bright": "#fdf9f1",
+            "outline": "#707974",
+            "on-secondary": "#ffffff",
+            "background": "#fdf9f1",
+            "on-tertiary-fixed": "#410000",
+            "outline-variant": "#bfc9c3",
+            "surface-tint": "#286955",
+            "on-secondary-fixed": "#082018",
+            "primary-container": "#1b5e4a",
+            "tertiary": "#79130a",
+            "secondary-fixed": "#cee9dc",
+            "on-tertiary-container": "#ffb5aa",
+            "inverse-surface": "#31302b",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed-dim": "#b2ccc0",
+            "secondary-container": "#cee9dc",
+            "surface-container-high": "#ece8e0",
+            "on-secondary-fixed-variant": "#344b42",
+            "on-surface-variant": "#404944",
+            "on-background": "#1c1c17",
+            "tertiary-fixed-dim": "#ffb4a8"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-xs": "0.375rem",
+            "space-xl": "2rem",
+            "space-sm": "0.75rem",
+            "margin": "1.25rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "label-sm": ["\"Noto Sans, sans-serif\""],
+            "label-md": ["\"Noto Sans, sans-serif\""],
+            "label-lg": ["\"Noto Sans, sans-serif\""],
+            "headline-lg": ["\"Noto Sans, sans-serif\""],
+            "body-lg": ["\"Noto Sans, sans-serif\""],
+            "body-sm": ["\"Noto Sans, sans-serif\""],
+            "headline-sm": ["\"Noto Sans, sans-serif\""],
+            "headline-md": ["\"Noto Sans, sans-serif\""],
+            "body-md": ["\"Noto Sans, sans-serif\""]
+          },
+          "fontSize": {
+            "label-sm": ["17px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "label-md": ["18px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "label-lg": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "body-lg": ["24px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "body-sm": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "1.45", "fontWeight": "650" }],
+            "headline-md": ["28px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "body-md": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    .physical-btn {
+      box-shadow: 0 3px 0 0 #06513e;
+    }
+    .physical-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 0 #06513e;
+    }
+    button:focus-visible, a:focus-visible {
+      outline: 3px solid #1b5e4a;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col antialiased selection:bg-secondary-container selection:text-on-secondary-fixed">
+<!-- 1. 顶部栏 (Top Header Bar) -->
+<header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm px-margin py-space-sm flex items-center justify-between gap-2">
+<button class="min-h-[52px] px-3 -ml-2 rounded-xl flex items-center gap-1.5 text-on-surface hover:bg-surface-container active:translate-y-[2px] transition-transform duration-150" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+<span class="font-label-md text-label-md">返回</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight text-center">
+      权限说明
+    </h1>
+<button class="min-h-[52px] px-4 rounded-full bg-secondary-container text-on-secondary-fixed border border-outline-variant flex items-center gap-1.5 hover:bg-secondary-fixed-dim active:translate-y-[2px] transition-all duration-150" id="readAloudBtn" onclick="toggleReadAloud()" type="button">
+<span class="material-symbols-outlined text-[22px]" id="readAloudIcon">volume_up</span>
+<span class="font-label-sm text-label-sm whitespace-nowrap" id="readAloudText">读给我听</span>
+</button>
+</header>
+<!-- 主内容区 -->
+<main class="flex-1 w-full max-w-md mx-auto px-margin pt-space-sm pb-space-xl flex flex-col gap-space-md">
+<!-- 2. 渡伯安抚引导条 (Dubo Calm Intro Strip) -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex items-center gap-4">
+<div class="w-[52px] h-[52px] rounded-full overflow-hidden shrink-0 border border-outline-variant bg-surface-container-low">
+<img alt="渡伯悬浮球" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAou8CIpYFFNVZn1CrmpBG2zJ16NPbvPADjDeBMa6vLXDHM9XJF7-bxWCUvekdMFx7OJjpykW5ZYM61BzFzRvdXzqG8YUwtCsNmklI6e1ntKVGkny-BRYfi4ghJ6CPFqkWGffqSPtxFuYcBsJMvrKweMwlyvYKLbugeiOGD8Zu6_WHy188yT-nWxwHv31CUBnZKJEv5x4p-ycJGRjwEMZDok7IcrntAWDfxQ5Yo62UPLDJIlWJtmgwFBQGNe5cR4Q"/>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium leading-snug">
+        用到哪项再开哪项，不开也能正常用基础功能
+      </p>
+</section>
+<!-- 3. 三张大白话权限说明卡片 -->
+<section aria-label="权限列表" class="flex flex-col gap-space-md">
+<!-- 卡片 1：麦克风 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 flex flex-col gap-3.5">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">mic</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+            麦克风
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          和渡伯语音说话；不开可改用打字
+        </p>
+<div class="pt-1 flex justify-end">
+<button class="min-h-[52px] px-6 rounded-xl bg-surface-container-low border border-outline-variant text-primary font-label-md text-label-md hover:bg-secondary-container active:translate-y-[2px] transition-all duration-150" onclick="handlePermissionAction(this, '麦克风')" type="button">
+            去开启
+          </button>
+</div>
+</article>
+<!-- 卡片 2：悬浮窗 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 flex flex-col gap-3.5">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">layers</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+            悬浮窗
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          在别的应用上显示渡伯小球；不开可在智渡内练习
+        </p>
+<div class="pt-1 flex justify-end">
+<button class="min-h-[52px] px-6 rounded-xl bg-surface-container-low border border-outline-variant text-primary font-label-md text-label-md hover:bg-secondary-container active:translate-y-[2px] transition-all duration-150" onclick="handlePermissionAction(this, '悬浮窗')" type="button">
+            去开启
+          </button>
+</div>
+</article>
+<!-- 卡片 3：无障碍引路 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 flex flex-col gap-3.5">
+<div class="flex items-center gap-3">
+<div class="w-11 h-11 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">touch_app</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+            无障碍引路
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          帮您框出屏幕按钮位置；渡伯不会代点付款或挂号
+        </p>
+<div class="pt-1 flex justify-end">
+<button class="min-h-[52px] px-6 rounded-xl bg-surface-container-low border border-outline-variant text-primary font-label-md text-label-md hover:bg-secondary-container active:translate-y-[2px] transition-all duration-150" onclick="showGuideModal()" type="button">
+            去了解
+          </button>
+</div>
+</article>
+</section>
+<!-- 4. 底部堆叠操作区 (Bottom Stacked Actions) -->
+<section class="mt-space-sm flex flex-col gap-space-sm">
+<button class="w-full min-h-[64px] rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg physical-btn transition-all duration-150 flex items-center justify-center" onclick="showToast('已为您保存设置，现在可以开始使用智渡')" type="button">
+        好的，我知道了
+      </button>
+<button class="w-full min-h-[56px] rounded-xl bg-surface-container-lowest border border-outline-variant text-on-surface font-label-md text-label-md hover:bg-surface-container active:translate-y-[2px] transition-all duration-150 flex items-center justify-center" onclick="showToast('已跳过权限开启，您可随时在设置中打开')" type="button">
+        暂不开启，先直接用
+      </button>
+<div class="pt-1 flex justify-center">
+<a class="min-h-[52px] px-5 rounded-xl inline-flex items-center justify-center gap-2 text-on-surface-variant hover:bg-surface-container active:translate-y-[2px] transition-all duration-150" href="#" onclick="event.preventDefault(); showToast('正在返回首页')">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="font-label-md text-label-md">回到首页</span>
+</a>
+</div>
+</section>
+</main>
+<!-- 无障碍引路说明弹窗 -->
+<div aria-labelledby="guideModalTitle" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/40 px-margin" id="guideModal" role="dialog">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 w-full max-w-sm flex flex-col gap-4">
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface" id="guideModalTitle">
+        关于无障碍引路
+      </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        开启后，渡伯只会在屏幕上用方框指出按钮在哪里，方便您自己点击。渡伯绝对不会代替您输入密码、付款或挂号。
+      </p>
+<div class="pt-2 flex flex-col gap-3">
+<button class="w-full min-h-[56px] rounded-xl bg-primary-container text-on-primary font-label-md text-label-md physical-btn transition-all duration-150" onclick="closeGuideModal()" type="button">
+          我知道了
+        </button>
+</div>
+</div>
+</div>
+<!-- 轻提示条 -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-inverse-surface text-inverse-on-surface px-5 py-3.5 rounded-xl font-label-sm text-label-sm max-w-[90vw] text-center" id="toast">
+</div>
+<script>
+    let isReading = false;
+    function toggleReadAloud() {
+      isReading = !isReading;
+      const btn = document.getElementById('readAloudBtn');
+      const icon = document.getElementById('readAloudIcon');
+      const text = document.getElementById('readAloudText');
+      if (isReading) {
+        btn.classList.remove('bg-secondary-container', 'text-on-secondary-fixed');
+        btn.classList.add('bg-primary-container', 'text-on-primary');
+        icon.textContent = 'stop_circle';
+        text.textContent = '正在朗读';
+        showToast('正在为您朗读权限说明');
+      } else {
+        btn.classList.add('bg-secondary-container', 'text-on-secondary-fixed');
+        btn.classList.remove('bg-primary-container', 'text-on-primary');
+        icon.textContent = 'volume_up';
+        text.textContent = '读给我听';
+      }
+    }
+
+    function handlePermissionAction(btn, name) {
+      if (btn.dataset.enabled === 'true') {
+        btn.dataset.enabled = 'false';
+        btn.textContent = '去开启';
+        btn.classList.remove('bg-secondary-container', 'text-on-secondary-fixed');
+        btn.classList.add('bg-surface-container-low', 'text-primary');
+        showToast('已关闭「' + name + '」');
+      } else {
+        btn.dataset.enabled = 'true';
+        btn.textContent = '已开启';
+        btn.classList.remove('bg-surface-container-low', 'text-primary');
+        btn.classList.add('bg-secondary-container', 'text-on-secondary-fixed');
+        showToast('已为您开启「' + name + '」');
+      }
+    }
+
+    function showGuideModal() {
+      const modal = document.getElementById('guideModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeGuideModal() {
+      const modal = document.getElementById('guideModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2600);
+    }
+  </script>
+</body></html>

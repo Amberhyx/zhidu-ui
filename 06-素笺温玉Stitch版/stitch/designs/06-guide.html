@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>智渡 · 悬浮引导</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-background": "#1c1c17",
+            "on-surface": "#1c1c17",
+            "surface-container-lowest": "#ffffff",
+            "primary-container": "#1b5e4a",
+            "on-tertiary-fixed": "#410000",
+            "surface-container-highest": "#e6e2da",
+            "on-tertiary-container": "#ffb5aa",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#002117",
+            "on-primary-fixed-variant": "#06513e",
+            "surface-dim": "#dddad2",
+            "surface-container": "#f1ede5",
+            "secondary-fixed-dim": "#b2ccc0",
+            "primary-fixed-dim": "#93d4ba",
+            "outline": "#707974",
+            "outline-variant": "#bfc9c3",
+            "tertiary-fixed": "#ffdad4",
+            "on-error": "#ffffff",
+            "on-error-container": "#93000a",
+            "background": "#fdf9f1",
+            "tertiary": "#79130a",
+            "surface-bright": "#fdf9f1",
+            "primary": "#004534",
+            "on-primary-container": "#94d5bc",
+            "tertiary-container": "#9a2b1e",
+            "secondary-fixed": "#cee9dc",
+            "on-tertiary-fixed-variant": "#881e13",
+            "surface-container-high": "#ece8e0",
+            "surface": "#fdf9f1",
+            "surface-variant": "#e6e2da",
+            "tertiary-fixed-dim": "#ffb4a8",
+            "inverse-primary": "#93d4ba",
+            "on-surface-variant": "#404944",
+            "surface-tint": "#286955",
+            "on-secondary-fixed": "#082018",
+            "inverse-on-surface": "#f4f0e8",
+            "on-secondary-fixed-variant": "#344b42",
+            "secondary-container": "#cee9dc",
+            "on-tertiary": "#ffffff",
+            "on-secondary-container": "#52695f",
+            "surface-container-low": "#f7f3eb",
+            "inverse-surface": "#31302b",
+            "secondary": "#4c6359",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "primary-fixed": "#aef0d6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xs": "0.375rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "margin": "1.25rem",
+            "space-sm": "0.75rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "label-md": ["\"Noto Sans SC\", \"Noto Sans\", sans-serif"],
+            "headline-md": ["\"Noto Sans SC\", \"Noto Sans\", sans-serif"],
+            "body-md": ["\"Noto Sans SC\", \"Noto Sans\", sans-serif"],
+            "body-sm": ["\"Noto Sans SC\", \"Noto Sans\", sans-serif"],
+            "label-sm": ["\"Noto Sans SC\", \"Noto Sans\", sans-serif"],
+            "body-lg": ["\"Noto Sans SC\", \"Noto Sans\", sans-serif"],
+            "headline-lg": ["\"Noto Sans SC\", \"Noto Sans\", sans-serif"],
+            "label-lg": ["\"Noto Sans SC\", \"Noto Sans\", sans-serif"],
+            "headline-sm": ["\"Noto Sans SC\", \"Noto Sans\", sans-serif"]
+          },
+          "fontSize": {
+            "label-md": ["18px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "body-md": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "body-sm": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "label-sm": ["17px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "body-lg": ["24px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-lg": ["32px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "label-lg": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "headline-sm": ["22px", { "lineHeight": "1.45", "fontWeight": "650" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    input[type="range"].tactile-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 10px;
+      border-radius: 9999px;
+      background: #e6e2da;
+      outline: none;
+    }
+    input[type="range"].tactile-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 9999px;
+      background: #1b5e4a;
+      border: 3px solid #ffffff;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<div class="max-w-[430px] mx-auto min-h-screen flex flex-col justify-between bg-surface-container-low relative overflow-x-hidden">
+<!-- 1. 顶部悬浮栏 (Top Overlay Bar) -->
+<header class="sticky top-0 z-40 bg-surface px-margin py-space-sm flex items-center justify-between gap-2">
+<button class="min-h-[52px] px-4 rounded-full bg-surface-container-high text-on-surface border border-outline-variant flex items-center gap-1.5 font-label-md text-label-md active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-[3px] focus:ring-primary-container shrink-0" type="button">
+<span class="material-symbols-outlined text-[22px]">arrow_back</span>
+<span>返回智渡</span>
+</button>
+<button class="min-h-[52px] px-4 rounded-full bg-secondary-container text-on-secondary-container border border-outline-variant flex items-center gap-1.5 font-label-md text-label-md active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-[3px] focus:ring-primary-container shrink-0" id="top-read-btn" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">volume_up</span>
+<span>读给我听</span>
+</button>
+</header><div class="bg-[#EBE5D9] border-y border-outline-variant px-margin py-2 text-center"><p class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">正在看：系统设置 · 声音和振动</p></div>
+<!-- 2. 上半部分背景模拟系统设置页（声音和振动） -->
+<main class="flex-1 px-margin pt-space-sm pb-space-lg flex flex-col justify-start">
+<div class="mb-space-sm px-1">
+<h1 class="font-headline-sm text-headline-sm text-on-surface">声音和振动</h1>
+</div>
+<section aria-label="系统设置列表" class="bg-surface-container-lowest rounded-xl border border-outline-variant divide-y divide-outline-variant">
+<!-- 3. 目标高亮框 (Target Highlight Box) 围绕「媒体音量」 -->
+<div class="relative p-space-md bg-surface-container-lowest rounded-t-xl border-[3px] border-primary-container -m-[1px] z-10">
+<div class="absolute -top-4 left-3 bg-primary-container text-on-primary px-3 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">touch_app</span>
+<span>点这里调声音</span>
+</div>
+<div class="pt-2 flex items-center justify-between mb-2">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary-container text-[26px]">music_note</span>
+<label class="font-label-lg text-label-lg text-on-surface" for="media-vol">媒体音量</label>
+</div>
+<span class="font-label-md text-label-md text-primary-container" id="media-vol-val">65%</span>
+</div>
+<input class="tactile-slider w-full min-h-[52px]" id="media-vol" max="100" min="0" type="range" value="65"/>
+</div>
+<!-- 来电音量 -->
+<div class="p-space-md opacity-75">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">call</span>
+<label class="font-label-md text-label-md text-on-surface" for="ring-vol">来电音量</label>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">80%</span>
+</div>
+<input class="tactile-slider w-full min-h-[52px]" id="ring-vol" max="100" min="0" type="range" value="80"/>
+</div>
+<!-- 闹钟音量 -->
+<div class="p-space-md opacity-75">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">alarm</span>
+<label class="font-label-md text-label-md text-on-surface" for="alarm-vol">闹钟音量</label>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">70%</span>
+</div>
+<input class="tactile-slider w-full min-h-[52px]" id="alarm-vol" max="100" min="0" type="range" value="70"/>
+</div>
+<!-- 振动开关 -->
+<div class="p-space-md flex items-center justify-between opacity-75">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">vibration</span>
+<span class="font-label-md text-label-md text-on-surface">振动</span>
+</div>
+<button aria-checked="true" class="min-h-[52px] min-w-[92px] px-3 rounded-full bg-primary-container text-on-primary flex items-center justify-between gap-2 font-label-md text-label-md active:translate-y-[2px] transition-transform duration-150" id="vibrate-switch" role="switch" type="button">
+<span id="vibrate-label">开</span>
+<span class="w-7 h-7 rounded-full bg-on-primary inline-block"></span>
+</button>
+</div>
+</section>
+</main>
+<!-- 4. 停靠的渡伯悬浮球 (Docked Floating Dubo Orb) & 5. 底部引导面板 (Bottom Guide Sheet) -->
+<div class="relative z-30 mt-space-md">
+<!-- 渡伯悬浮球：停靠在右侧边缘、紧邻底部引导面板上方 -->
+<div class="flex justify-end px-margin -mb-4 relative z-40">
+<button class="flex flex-col items-center gap-1 group focus:outline-none" type="button">
+<div class="relative w-16 h-16 rounded-full border-[3px] border-primary-container bg-surface-container-lowest overflow-hidden">
+<img alt="渡伯头像" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7U13sZ43bIZSUQQvu5ecoci4n6UocuAQMz_YfnLqSfcDUBfKgBdgraBL7erZUObDxGu2byQ5uctxtnqbR3DIjuTNhF9XSeM_JAXQFsc24g8guyEBoiK7d3CuRZyiDZtEdzKchTUb8-a0-C1M7-_wyblJElub6nrFYrTkHEaZgtGQ2HMF57HB4ZRsgHT-93sit2KulUt7PdzyvcptGRupGpCQGaKQyYAF7K7jyaiAbnVADxclWqGIqOkahHSbCng"/>
+<span class="absolute top-0.5 right-0.5 w-3.5 h-3.5 rounded-full bg-primary-container border-2 border-surface-container-lowest"></span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">指导</span>
+</button>
+</div>
+<!-- 底部引导面板 -->
+<section aria-label="渡伯引导面板" class="bg-surface-container-lowest rounded-t-[24px] border-t border-x border-outline-variant px-margin pt-space-lg pb-space-md">
+<div class="mb-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">这一行就是媒体音量</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">滑块需要您自己拖动，渡伯不会替您改</p>
+</div>
+<!-- 模式选择胶囊组 -->
+<div aria-label="引导模式选择" class="flex flex-wrap gap-2.5 my-space-md" role="group">
+<button class="mode-chip min-h-[52px] px-4 rounded-full bg-surface-container text-on-surface border border-outline-variant flex items-center gap-1.5 font-label-md text-label-md active:translate-y-[2px] transition-transform duration-150" type="button">
+<span class="material-symbols-outlined text-[20px]">volume_up</span>
+<span>读给我听</span>
+</button>
+<button aria-pressed="true" class="mode-chip min-h-[52px] px-4 rounded-full bg-primary-container text-on-primary border border-primary-container flex items-center gap-1.5 font-label-md text-label-md active:translate-y-[2px] transition-transform duration-150" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">ads_click</span>
+<span>指给我看</span>
+</button>
+<button class="mode-chip min-h-[52px] px-4 rounded-full bg-surface-container text-on-surface border border-outline-variant flex items-center gap-1.5 font-label-md text-label-md active:translate-y-[2px] transition-transform duration-150" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+<span>精简画面</span>
+</button>
+</div>
+<!-- 底部固定双按钮控制栏 -->
+<div class="grid grid-cols-2 gap-3.5 pt-2">
+<button class="min-h-[64px] rounded-[22px] bg-surface-container-high text-on-surface border border-outline-variant border-b-[3px] border-b-outline flex items-center justify-center gap-2 font-label-lg text-label-lg active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-[3px] focus:ring-primary-container" id="pause-btn" type="button">
+<span class="material-symbols-outlined text-[24px]">pause_circle</span>
+<span>暂停</span>
+</button>
+<button class="min-h-[64px] rounded-[22px] bg-tertiary text-on-tertiary border-b-[3px] border-b-on-tertiary-fixed flex items-center justify-center gap-2 font-label-lg text-label-lg active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-[3px] focus:ring-primary-container" id="stop-btn" type="button">
+<span class="material-symbols-outlined text-[24px]">stop_circle</span>
+<span>结束</span>
+</button>
+</div>
+</section>
+</div>
+</div>
+<script>
+    const mediaSlider = document.getElementById('media-vol');
+    const mediaVal = document.getElementById('media-vol-val');
+    mediaSlider.addEventListener('input', (e) => {
+      mediaVal.textContent = e.target.value + '%';
+    });
+
+    const vibrateSwitch = document.getElementById('vibrate-switch');
+    const vibrateLabel = document.getElementById('vibrate-label');
+    vibrateSwitch.addEventListener('click', () => {
+      const isChecked = vibrateSwitch.getAttribute('aria-checked') === 'true';
+      vibrateSwitch.setAttribute('aria-checked', String(!isChecked));
+      vibrateLabel.textContent = isChecked ? '关' : '开';
+      vibrateSwitch.classList.toggle('bg-primary-container', !isChecked);
+      vibrateSwitch.classList.toggle('text-on-primary', !isChecked);
+      vibrateSwitch.classList.toggle('bg-surface-container-high', isChecked);
+      vibrateSwitch.classList.toggle('text-on-surface', isChecked);
+    });
+
+    const modeChips = document.querySelectorAll('.mode-chip');
+    modeChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        modeChips.forEach(c => {
+          c.setAttribute('aria-pressed', 'false');
+          c.classList.remove('bg-primary-container', 'text-on-primary', 'border-primary-container');
+          c.classList.add('bg-surface-container', 'text-on-surface', 'border-outline-variant');
+        });
+        chip.setAttribute('aria-pressed', 'true');
+        chip.classList.remove('bg-surface-container', 'text-on-surface', 'border-outline-variant');
+        chip.classList.add('bg-primary-container', 'text-on-primary', 'border-primary-container');
+      });
+    });
+  </script>
+</body></html>

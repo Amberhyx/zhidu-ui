@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>智渡 · 防骗练习 3 / 6</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-container": "#52695f",
+            "secondary-fixed-dim": "#b2ccc0",
+            "secondary": "#4c6359",
+            "surface-container-highest": "#e6e2da",
+            "surface-container-low": "#f7f3eb",
+            "on-tertiary-container": "#ffb5aa",
+            "surface-container-high": "#ece8e0",
+            "on-primary-fixed": "#002117",
+            "surface-container": "#f1ede5",
+            "outline-variant": "#bfc9c3",
+            "on-tertiary-fixed-variant": "#881e13",
+            "secondary-container": "#cee9dc",
+            "background": "#fdf9f1",
+            "on-primary": "#ffffff",
+            "on-background": "#1c1c17",
+            "on-secondary-fixed": "#082018",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed": "#cee9dc",
+            "on-surface": "#1c1c17",
+            "surface-variant": "#e6e2da",
+            "inverse-on-surface": "#f4f0e8",
+            "surface": "#fdf9f1",
+            "on-tertiary-fixed": "#410000",
+            "primary": "#004534",
+            "error-container": "#ffdad6",
+            "inverse-surface": "#31302b",
+            "on-secondary-fixed-variant": "#344b42",
+            "primary-fixed": "#aef0d6",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed-variant": "#06513e",
+            "on-surface-variant": "#404944",
+            "tertiary": "#79130a",
+            "primary-container": "#1b5e4a",
+            "surface-bright": "#fdf9f1",
+            "inverse-primary": "#93d4ba",
+            "surface-tint": "#286955",
+            "tertiary-container": "#9a2b1e",
+            "tertiary-fixed": "#ffdad4",
+            "primary-fixed-dim": "#93d4ba",
+            "on-primary-container": "#94d5bc",
+            "surface-dim": "#dddad2",
+            "outline": "#707974",
+            "on-error": "#ffffff",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "tertiary-fixed-dim": "#ffb4a8"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2rem",
+            "margin": "1.25rem",
+            "space-xs": "0.375rem",
+            "space-md": "1rem",
+            "space-sm": "0.75rem",
+            "space-lg": "1.5rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "body-sm": ["\"Noto Sans, sans-serif\""],
+            "body-lg": ["\"Noto Sans, sans-serif\""],
+            "headline-sm": ["\"Noto Sans, sans-serif\""],
+            "label-sm": ["\"Noto Sans, sans-serif\""],
+            "label-lg": ["\"Noto Sans, sans-serif\""],
+            "body-md": ["\"Noto Sans, sans-serif\""],
+            "headline-md": ["\"Noto Sans, sans-serif\""],
+            "headline-lg": ["\"Noto Sans, sans-serif\""],
+            "label-md": ["\"Noto Sans, sans-serif\""]
+          },
+          "fontSize": {
+            "body-sm": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "body-lg": ["24px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "1.45", "fontWeight": "650" }],
+            "label-sm": ["17px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "label-lg": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "body-md": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "label-md": ["18px", { "lineHeight": "1.4", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: "Noto Sans SC", "Noto Sans", sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    .focus-ring:focus-visible {
+      outline: 3px solid #1b5e4a;
+      outline-offset: 2px;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-surface min-h-screen flex flex-col items-center">
+<!-- Mobile App Container -->
+<div class="w-full max-w-md min-h-screen bg-surface-container-low flex flex-col">
+<!-- 1. 顶部导航栏 (TopAppBar) -->
+<header class="sticky top-0 z-40 bg-surface-container-low/95 backdrop-blur-sm px-margin py-space-sm flex items-center justify-between gap-2">
+<!-- 左侧「返回」按钮 -->
+<button aria-label="返回" class="focus-ring min-h-[52px] px-3 rounded-xl flex items-center gap-1 text-primary hover:bg-surface-container active:translate-y-[2px] transition-transform duration-150 shrink-0 whitespace-nowrap" onclick="handleBack()" type="button">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+<span class="font-label-md text-label-md">返回</span>
+</button>
+<!-- 中间标题「防骗练习 3 / 6」 -->
+<!-- 右侧「退出练习」与「读给我听」胶囊按钮 -->
+<div class="flex items-center gap-1.5 shrink-0">
+<button class="focus-ring min-h-[52px] px-3 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-variant active:translate-y-[2px] transition-transform duration-150 whitespace-nowrap" onclick="openExitModal()" type="button">
+          退出练习
+        </button>
+<button aria-pressed="false" class="focus-ring min-h-[52px] px-3.5 rounded-full bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm flex items-center gap-1 hover:bg-primary-fixed active:translate-y-[2px] transition-transform duration-150 whitespace-nowrap" id="topReadBtn" onclick="toggleReadAloud()" type="button">
+<span class="material-symbols-outlined" data-icon="volume_up">volume_up</span>
+<span>读给我听</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-margin pt-space-xs pb-space-xl flex flex-col gap-space-md"><h1 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight text-center">防骗练习 3 / 6</h1>
+<!-- 2. 进度条与示例提示 -->
+<section aria-label="练习进度">
+<div aria-valuemax="6" aria-valuemin="1" aria-valuenow="3" class="grid grid-cols-6 gap-2" role="progressbar">
+<div class="h-2.5 rounded-full bg-primary-container"></div>
+<div class="h-2.5 rounded-full bg-primary-container"></div>
+<div class="h-2.5 rounded-full bg-primary-container"></div>
+<div class="h-2.5 rounded-full bg-surface-container-high"></div>
+<div class="h-2.5 rounded-full bg-surface-container-high"></div>
+<div class="h-2.5 rounded-full bg-surface-container-high"></div>
+</div>
+<p class="mt-space-xs font-label-sm text-label-sm text-on-surface-variant text-center">
+          示例 · 这是练习，不会扣款
+        </p>
+</section>
+<!-- 3. 风险警示主标题 -->
+<section class="pt-space-xs">
+<h2 class="font-headline-lg text-headline-lg text-tertiary-container text-center leading-tight">
+          先停一下，核对收款方
+        </h2>
+</section>
+<!-- 4. 纸质收据卡片 -->
+<section aria-label="收款信息核对" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 flex flex-col gap-4">
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-3.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">项目名称</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">社区活动服务费</span>
+</div>
+<div class="flex flex-col gap-1 border-b border-outline-variant pb-3.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">应付金额</span>
+<div class="font-headline-lg text-headline-lg text-on-surface tabular-nums tracking-tight">
+            68 元<span class="font-body-md text-body-md text-on-surface-variant ml-1.5">（示例）</span>
+</div>
+</div>
+<!-- 高亮风险行 -->
+<div class="bg-tertiary-fixed rounded-lg px-4 py-3.5 flex items-center justify-between gap-2">
+<span class="font-label-md text-label-md text-tertiary-container font-bold">
+            收款方：个人账户
+          </span>
+<span class="font-label-sm text-label-sm text-tertiary-container font-semibold shrink-0">
+            请核实
+          </span>
+</div>
+</section>
+<!-- 5. 守护拦截提示条 -->
+<section aria-label="守护提示" class="bg-secondary-container/60 border border-outline-variant rounded-xl px-4 py-3.5 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container shrink-0 mt-0.5" data-icon="shield" data-weight="fill" style="font-variation-settings: 'FILL' 1;">shield</span>
+<p class="font-body-md text-body-md text-on-surface">
+          已为您暂停协助：消息说是社区收费，收款方却是个人
+        </p>
+</section>
+<!-- 6. 纵向堆叠行动按钮与安全退路 -->
+<section class="flex flex-col gap-[14px] pt-space-xs">
+<!-- 次级按钮「读给我听」 -->
+<button class="focus-ring w-full min-h-[56px] rounded-xl bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-surface-container active:translate-y-[2px] transition-transform duration-150" id="mainReadBtn" onclick="toggleReadAloud()" type="button">
+<span class="material-symbols-outlined text-primary-container" data-icon="volume_up">volume_up</span>
+<span id="mainReadLabel">读给我听</span>
+</button>
+<!-- 超大主行动按钮「返回上一页」 -->
+<button class="focus-ring w-full min-h-[64px] rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg border-b-[3px] border-on-primary-fixed flex items-center justify-center gap-2 hover:bg-primary active:translate-y-[2px] transition-transform duration-150" onclick="handleBack()" type="button">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+<span>返回上一页</span>
+</button>
+<!-- 次级按钮「请家人帮忙核对」 -->
+<button class="focus-ring w-full min-h-[56px] rounded-xl bg-surface-container-high border border-outline-variant text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-surface-variant active:translate-y-[2px] transition-transform duration-150" onclick="showToast('已为您准备好核对卡片，可请家人一起查看')" type="button">
+<span class="material-symbols-outlined text-primary-container" data-icon="diversity_3">diversity_3</span>
+<span>请家人帮忙核对</span>
+</button>
+<!-- 轻声文字按钮「点错了」 -->
+<button class="focus-ring w-full min-h-[52px] rounded-xl text-on-surface-variant font-label-md text-label-md flex items-center justify-center hover:bg-surface-container active:translate-y-[2px] transition-transform duration-150" onclick="openMistakeModal()" type="button">
+          点错了
+        </button>
+<!-- 页面底部安全退路链接「回到首页」 -->
+<div class="pt-2 flex justify-center">
+<a class="focus-ring min-h-[52px] px-6 rounded-xl inline-flex items-center justify-center gap-1.5 text-primary font-label-md text-label-md underline underline-offset-4 hover:bg-surface-container" href="#home" onclick="event.preventDefault(); showToast('正在返回首页')">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span>回到首页</span>
+</a>
+</div>
+</section>
+</main>
+</div>
+<!-- 轻提示 Toast -->
+<div aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden max-w-sm w-[90%] bg-inverse-surface text-inverse-on-surface px-5 py-3.5 rounded-xl font-body-sm text-body-sm text-center shadow-lg" id="toast" role="status">
+</div>
+<!-- 确认弹窗 (退出练习 / 点错了) -->
+<div aria-labelledby="modalTitle" aria-modal="true" class="fixed inset-0 z-50 hidden bg-on-surface/50 flex items-center justify-center p-margin" id="confirmModal" role="dialog">
+<div class="w-full max-w-sm bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col gap-5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-center" id="modalTitle">
+        确定要退出本次练习吗？
+      </h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-center" id="modalDesc">
+        这是防骗练习，随时可以重新开始。
+      </p>
+<div class="flex flex-col gap-3">
+<button class="focus-ring w-full min-h-[56px] rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg border-b-[3px] border-on-primary-fixed active:translate-y-[2px] transition-transform duration-150" id="modalConfirmBtn" onclick="confirmAction()" type="button">
+          确定
+        </button>
+<button class="focus-ring w-full min-h-[56px] rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg active:translate-y-[2px] transition-transform duration-150" onclick="closeModal()" type="button">
+          点错了
+        </button>
+</div>
+</div>
+</div>
+<script>
+    let isReading = false;
+    let currentModalAction = null;
+
+    function toggleReadAloud() {
+      isReading = !isReading;
+      const topBtn = document.getElementById('topReadBtn');
+      const mainLabel = document.getElementById('mainReadLabel');
+      if (isReading) {
+        topBtn.setAttribute('aria-pressed', 'true');
+        topBtn.classList.add('bg-primary-container', 'text-on-primary');
+        topBtn.classList.remove('bg-secondary-container', 'text-on-secondary-fixed');
+        mainLabel.textContent = '正在为您朗读（点击暂停）';
+        showToast('正在为您朗读：先停一下，核对收款方。收款方为个人账户，请核实。');
+      } else {
+        topBtn.setAttribute('aria-pressed', 'false');
+        topBtn.classList.remove('bg-primary-container', 'text-on-primary');
+        topBtn.classList.add('bg-secondary-container', 'text-on-secondary-fixed');
+        mainLabel.textContent = '读给我听';
+        showToast('已暂停朗读');
+      }
+    }
+
+    function handleBack() {
+      showToast('已返回上一页，本次练习未扣款');
+    }
+
+    function openExitModal() {
+      currentModalAction = 'exit';
+      document.getElementById('modalTitle').textContent = '确定要退出本次练习吗？';
+      document.getElementById('modalDesc').textContent = '退出后不会保存当前进度，随时可以重新开始。';
+      document.getElementById('confirmModal').classList.remove('hidden');
+    }
+
+    function openMistakeModal() {
+      currentModalAction = 'mistake';
+      document.getElementById('modalTitle').textContent = '确定是点错了吗？';
+      document.getElementById('modalDesc').textContent = '没关系，点“确定”可返回上一步重新选择。';
+      document.getElementById('confirmModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('confirmModal').classList.add('hidden');
+      currentModalAction = null;
+    }
+
+    function confirmAction() {
+      const action = currentModalAction;
+      closeModal();
+      if (action === 'exit') {
+        showToast('已退出防骗练习');
+      } else if (action === 'mistake') {
+        showToast('已为您返回上一步');
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3000);
+    }
+  </script>
+</body></html>

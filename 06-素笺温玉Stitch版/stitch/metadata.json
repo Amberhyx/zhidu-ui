@@ -1,0 +1,102 @@
+{
+  "projectId": "6172695027314817130",
+  "title": "智渡 Zhidu · 素笺适老版",
+  "deviceType": "MOBILE",
+  "designSystem": {
+    "id": "assets/e08ef52c167e4177b67faf75e6129925",
+    "displayName": "Zhidu Tactile Linen"
+  },
+  "ipAssets": {
+    "duboFull": {
+      "screenId": "6852298104944082907",
+      "title": "渡伯 · 全身形象（真图）"
+    },
+    "duboOrb": {
+      "screenId": "18401721801821732739",
+      "title": "渡伯 · 悬浮球（真图）"
+    }
+  },
+  "screens": {
+    "01-home": {
+      "id": "451466bc19eb4a28b281811ac5be7f59",
+      "sourceScreen": "projects/6172695027314817130/screens/451466bc19eb4a28b281811ac5be7f59",
+      "title": "智渡 · 首页与语音对话入口",
+      "slug": "01-home",
+      "width": 846,
+      "height": 1768
+    },
+    "02-services": {
+      "id": "35c76f08e5b04c42a7cc0e7e0f2c5c27",
+      "sourceScreen": "projects/6172695027314817130/screens/35c76f08e5b04c42a7cc0e7e0f2c5c27",
+      "title": "智渡 · 办事大厅",
+      "slug": "02-services",
+      "width": 780,
+      "height": 2242
+    },
+    "03-call": {
+      "id": "10ff0492a3ab4cf4a3b93e0c61536c3a",
+      "sourceScreen": "projects/6172695027314817130/screens/10ff0492a3ab4cf4a3b93e0c61536c3a",
+      "title": "智渡 · 和渡伯说话",
+      "slug": "03-call",
+      "width": 780,
+      "height": 1768
+    },
+    "04-fraud": {
+      "id": "c6d387266a6142589322c86d97e33761",
+      "sourceScreen": "projects/6172695027314817130/screens/c6d387266a6142589322c86d97e33761",
+      "title": "智渡 · 防骗练习风险识别与拦截确认页",
+      "slug": "04-fraud",
+      "width": 780,
+      "height": 2088
+    },
+    "05-phone-aid": {
+      "id": "a9120fb75e2f43178eb5217b0312e3be",
+      "sourceScreen": "projects/6172695027314817130/screens/a9120fb75e2f43178eb5217b0312e3be",
+      "title": "智渡 · 手机急救",
+      "slug": "05-phone-aid",
+      "width": 780,
+      "height": 1952
+    },
+    "06-guide": {
+      "id": "c23eaee81ccd4cf28073cc2cb50340b5",
+      "sourceScreen": "projects/6172695027314817130/screens/c23eaee81ccd4cf28073cc2cb50340b5",
+      "title": "智渡 · 悬浮引导（识屏引路）",
+      "slug": "06-guide",
+      "width": 780,
+      "height": 2212
+    },
+    "07-appliance": {
+      "id": "6c0d8138a19241459363e1602430284e",
+      "sourceScreen": "projects/6172695027314817130/screens/6c0d8138a19241459363e1602430284e",
+      "title": "智渡 · 用家电",
+      "slug": "07-appliance",
+      "width": 780,
+      "height": 2144
+    },
+    "08-me": {
+      "id": "06d371addf7b45e7b309c601215d42a4",
+      "sourceScreen": "projects/6172695027314817130/screens/06d371addf7b45e7b309c601215d42a4",
+      "title": "智渡 · 我的与适老设置",
+      "slug": "08-me",
+      "width": 780,
+      "height": 3076
+    },
+    "09-permissions": {
+      "id": "1ee1824c98ef493c8fe299688b366a13",
+      "sourceScreen": "projects/6172695027314817130/screens/1ee1824c98ef493c8fe299688b366a13",
+      "title": "智渡 · 权限说明",
+      "slug": "09-permissions",
+      "width": 780,
+      "height": 2310
+    },
+    "01-home-bigfont": {
+      "id": "35e18f6ebeef4664952db53c084fc5f0",
+      "sourceScreen": "projects/6172695027314817130/screens/35e18f6ebeef4664952db53c084fc5f0",
+      "title": "智渡 · 首页与语音对话入口（26号特大字档）",
+      "slug": "01-home-bigfont",
+      "width": 846,
+      "height": 1768
+    }
+  },
+  "lastSyncTime": "2026-12-18T20:14:30+08:00"
+}

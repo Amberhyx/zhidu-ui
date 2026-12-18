@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>智渡 - 我的</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed": "#082018",
+            "secondary-fixed-dim": "#b2ccc0",
+            "on-surface": "#1c1c17",
+            "on-tertiary-container": "#ffb5aa",
+            "inverse-primary": "#93d4ba",
+            "primary": "#004534",
+            "on-secondary": "#ffffff",
+            "tertiary-container": "#9a2b1e",
+            "inverse-on-surface": "#f4f0e8",
+            "outline-variant": "#bfc9c3",
+            "on-surface-variant": "#404944",
+            "tertiary-fixed": "#ffdad4",
+            "tertiary": "#79130a",
+            "surface-container-lowest": "#ffffff",
+            "secondary-fixed": "#cee9dc",
+            "surface-container-low": "#f7f3eb",
+            "tertiary-fixed-dim": "#ffb4a8",
+            "surface-tint": "#286955",
+            "surface-variant": "#e6e2da",
+            "on-secondary-container": "#52695f",
+            "background": "#fdf9f1",
+            "on-tertiary": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-primary-container": "#94d5bc",
+            "secondary-container": "#cee9dc",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed-variant": "#881e13",
+            "surface-container-high": "#ece8e0",
+            "primary-fixed": "#aef0d6",
+            "outline": "#707974",
+            "on-primary": "#ffffff",
+            "surface": "#fdf9f1",
+            "inverse-surface": "#31302b",
+            "on-secondary-fixed-variant": "#344b42",
+            "on-primary-fixed-variant": "#06513e",
+            "primary-container": "#1b5e4a",
+            "surface-dim": "#dddad2",
+            "secondary": "#4c6359",
+            "on-error": "#ffffff",
+            "primary-fixed-dim": "#93d4ba",
+            "on-primary-fixed": "#002117",
+            "surface-container": "#f1ede5",
+            "on-tertiary-fixed": "#410000",
+            "on-error-container": "#93000a",
+            "on-background": "#1c1c17",
+            "surface-bright": "#fdf9f1",
+            "surface-container-highest": "#e6e2da"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "space-sm": "0.75rem",
+            "space-xl": "2rem",
+            "gutter": "1rem",
+            "margin": "1.25rem",
+            "space-xs": "0.375rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "body-sm": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "body-lg": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "body-md": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "label-lg": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "label-md": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "headline-lg": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "headline-md": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "label-sm": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"]
+          },
+          "fontSize": {
+            "headline-sm": ["22px", { "lineHeight": "1.45", "fontWeight": "650" }],
+            "body-sm": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "body-lg": ["24px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "body-md": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "label-lg": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "label-md": ["18px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "headline-md": ["28px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "label-sm": ["17px", { "lineHeight": "1.4", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-surface dark:bg-inverse-surface flex justify-between items-center w-full px-margin py-space-sm">
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary tracking-tight">我的</h1>
+<div class="flex items-center gap-space-sm">
+<button class="min-h-[52px] px-space-md rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label-md text-label-md flex items-center justify-center hover:bg-surface-container active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" id="reset-btn" type="button">
+        恢复默认
+      </button>
+<button class="min-h-[52px] px-space-md rounded-full bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-space-xs hover:bg-primary active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" id="read-aloud-btn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined">volume_up</span>
+<span>读给我听</span>
+</button>
+</div>
+</header>
+<main class="flex-1 w-full max-w-xl mx-auto px-margin pt-space-sm pb-32 flex flex-col gap-space-lg">
+<section aria-label="蓝莓护照" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md flex items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant">我的蓝莓</span>
+<span class="font-headline-lg text-headline-lg text-primary tabular-nums">12 颗（示例）</span>
+</div>
+<button class="min-h-[52px] px-space-md rounded-full bg-secondary-container text-on-secondary-fixed font-label-md text-label-md shrink-0 hover:bg-secondary-fixed-dim active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" type="button">
+        看看记录
+      </button>
+</section>
+<section aria-label="文字大小调节" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md flex flex-col gap-space-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">文字大小</h2>
+<div class="grid grid-cols-3 gap-space-sm items-center">
+<button class="min-h-[60px] rounded-xl bg-surface-container border border-outline-variant text-on-surface font-label-lg text-label-lg flex items-center justify-center hover:bg-surface-container-high active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" id="font-decrease" type="button">
+          缩小
+        </button>
+<div class="min-h-[60px] rounded-xl bg-surface-container-low border border-outline-variant text-primary font-label-md text-label-md flex items-center justify-center text-center px-space-xs" id="font-size-label">
+          20 号 · 偏大
+        </div>
+<button class="min-h-[60px] rounded-xl bg-surface-container border border-outline-variant text-on-surface font-label-lg text-label-lg flex items-center justify-center hover:bg-surface-container-high active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" id="font-increase" type="button">
+          放大
+        </button>
+</div>
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-space-md">
+<p class="font-body-md text-body-md text-on-surface" id="font-preview-text">您好，我是渡伯，这些字看得清吗？</p>
+</div>
+</section>
+<section aria-label="朗读速度与悬浮球位置" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">朗读速度</h2>
+<button class="min-h-[52px] px-space-md rounded-full bg-surface-container border border-outline-variant text-primary font-label-md text-label-md flex items-center gap-space-xs hover:bg-surface-container-high active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" id="audition-btn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined">play_arrow</span>
+<span>试听</span>
+</button>
+</div>
+<div aria-label="朗读速度选择" class="grid grid-cols-3 gap-space-sm" role="radiogroup">
+<button class="speed-option min-h-[56px] rounded-xl bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center border border-outline-variant active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" data-active="false" data-group="speed" type="button">
+            慢一点
+          </button>
+<button class="speed-option min-h-[56px] rounded-xl bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" data-active="true" data-group="speed" type="button">
+            正常
+          </button>
+<button class="speed-option min-h-[56px] rounded-xl bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center border border-outline-variant active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" data-active="false" data-group="speed" type="button">
+            快一点
+          </button>
+</div>
+</div>
+<div class="border-t border-outline-variant pt-space-md flex flex-col gap-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">悬浮球靠哪边</h2>
+<div aria-label="悬浮球位置选择" class="grid grid-cols-2 gap-space-sm" role="radiogroup">
+<button class="orb-option min-h-[56px] rounded-xl bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" data-active="true" data-group="orb" type="button">
+            右边
+          </button>
+<button class="orb-option min-h-[56px] rounded-xl bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center border border-outline-variant active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" data-active="false" data-group="orb" type="button">
+            左边
+          </button>
+</div>
+</div>
+</section>
+<section aria-label="适老开关设置" class="bg-surface-container-lowest border border-outline-variant rounded-xl divide-y divide-outline-variant overflow-hidden">
+<div class="min-h-[64px] px-space-md py-space-sm flex items-center justify-between gap-space-md">
+<span class="font-body-md text-body-md text-on-surface">加深文字</span>
+<button aria-checked="false" class="a11y-switch min-h-[52px] flex items-center gap-space-sm px-space-xs rounded-full focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" role="switch" type="button">
+<span class="switch-label font-label-md text-label-md text-on-surface-variant">关</span>
+<span class="switch-track w-14 h-8 rounded-full bg-surface-container-highest border border-outline flex items-center p-1 transition-colors duration-150">
+<span class="switch-thumb w-6 h-6 rounded-full bg-on-surface-variant transition-transform duration-150"></span>
+</span>
+</button>
+</div>
+<div class="min-h-[64px] px-space-md py-space-sm flex items-center justify-between gap-space-md">
+<span class="font-body-md text-body-md text-on-surface">自动朗读回复</span>
+<button aria-checked="true" class="a11y-switch min-h-[52px] flex items-center gap-space-sm px-space-xs rounded-full focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" role="switch" type="button">
+<span class="switch-label font-label-md text-label-md text-primary">开</span>
+<span class="switch-track w-14 h-8 rounded-full bg-primary-container border border-primary-container flex items-center p-1 transition-colors duration-150">
+<span class="switch-thumb w-6 h-6 rounded-full bg-on-primary translate-x-6 transition-transform duration-150"></span>
+</span>
+</button>
+</div>
+<div class="min-h-[64px] px-space-md py-space-sm flex items-center justify-between gap-space-md">
+<span class="font-body-md text-body-md text-on-surface">按键震动提示</span>
+<button aria-checked="true" class="a11y-switch min-h-[52px] flex items-center gap-space-sm px-space-xs rounded-full focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" role="switch" type="button">
+<span class="switch-label font-label-md text-label-md text-primary">开</span>
+<span class="switch-track w-14 h-8 rounded-full bg-primary-container border border-primary-container flex items-center p-1 transition-colors duration-150">
+<span class="switch-thumb w-6 h-6 rounded-full bg-on-primary translate-x-6 transition-transform duration-150"></span>
+</span>
+</button>
+</div>
+<div class="min-h-[64px] px-space-md py-space-sm flex items-center justify-between gap-space-md">
+<span class="font-body-md text-body-md text-on-surface">减少动画</span>
+<button aria-checked="false" class="a11y-switch min-h-[52px] flex items-center gap-space-sm px-space-xs rounded-full focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" role="switch" type="button">
+<span class="switch-label font-label-md text-label-md text-on-surface-variant">关</span>
+<span class="switch-track w-14 h-8 rounded-full bg-surface-container-highest border border-outline flex items-center p-1 transition-colors duration-150">
+<span class="switch-thumb w-6 h-6 rounded-full bg-on-surface-variant transition-transform duration-150"></span>
+</span>
+</button>
+</div>
+</section>
+<section aria-label="更多守护功能" class="bg-surface-container-lowest border border-outline-variant rounded-xl divide-y divide-outline-variant overflow-hidden">
+<a class="min-h-[64px] px-space-md py-space-sm flex items-center justify-between gap-space-md hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" href="#anti-mistouch">
+<div class="flex items-center gap-space-md">
+<span aria-hidden="true" class="material-symbols-outlined text-primary">touch_app</span>
+<span class="font-body-md text-body-md text-on-surface">防误触设置</span>
+</div>
+<span aria-hidden="true" class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</a>
+<a class="min-h-[64px] px-space-md py-space-sm flex items-center justify-between gap-space-md hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" href="#emergency">
+<div class="flex items-center gap-space-md">
+<span aria-hidden="true" class="material-symbols-outlined text-tertiary">medical_services</span>
+<span class="font-body-md text-body-md text-on-surface">手机急救</span>
+</div>
+<span aria-hidden="true" class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</a>
+<a class="min-h-[64px] px-space-md py-space-sm flex items-center justify-between gap-space-md hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" href="#practice">
+<div class="flex items-center gap-space-md">
+<span aria-hidden="true" class="material-symbols-outlined text-primary">visibility</span>
+<span class="font-body-md text-body-md text-on-surface">练习看屏幕</span>
+</div>
+<span aria-hidden="true" class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</a>
+<a class="min-h-[64px] px-space-md py-space-sm flex items-center justify-between gap-space-md hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container" href="#permissions">
+<div class="flex items-center gap-space-md">
+<span aria-hidden="true" class="material-symbols-outlined text-primary">verified_user</span>
+<span class="font-body-md text-body-md text-on-surface">权限说明</span>
+</div>
+<span aria-hidden="true" class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</a>
+</section>
+</main>
+<nav aria-label="主导航" class="bg-surface-container-low dark:bg-inverse-surface fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin py-space-xs">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 min-h-[56px] hover:bg-surface-container dark:hover:bg-surface-variant rounded-xl active:translate-y-[2px] transition-transform duration-150" href="#chat">
+<span aria-hidden="true" class="material-symbols-outlined">chat_bubble</span>
+<span class="font-label-md text-label-md">对话</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1.5 min-h-[56px] hover:bg-surface-container dark:hover:bg-surface-variant rounded-xl active:translate-y-[2px] transition-transform duration-150" href="#tasks">
+<span aria-hidden="true" class="material-symbols-outlined">assignment</span>
+<span class="font-label-md text-label-md">办事</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center bg-secondary-container dark:bg-primary-container text-on-secondary-container dark:text-on-primary-container rounded-xl px-4 py-1.5 min-h-[56px] active:translate-y-[2px] transition-transform duration-150" href="#profile">
+<span aria-hidden="true" class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-md text-label-md">我的</span>
+</a>
+</nav>
+<div aria-labelledby="modal-title" aria-modal="true" class="hidden fixed inset-0 z-50 bg-on-surface/50 flex items-center justify-center p-margin" id="reset-modal" role="dialog">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg w-full max-w-sm flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface" id="modal-title">确定恢复默认设置吗？</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">文字大小、朗读速度和开关都会变回刚安装时的样子。</p>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<button class="min-h-[60px] rounded-xl bg-surface-container border border-outline-variant text-on-surface font-label-lg text-label-lg flex items-center justify-center active:translate-y-[2px] transition-transform duration-150" id="modal-cancel" type="button">
+          点错了
+        </button>
+<button class="min-h-[60px] rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center active:translate-y-[2px] transition-transform duration-150" id="modal-confirm" type="button">
+          确定
+        </button>
+</div>
+</div>
+</div>
+<div class="hidden fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-inverse-surface text-inverse-on-surface px-space-lg py-space-sm rounded-full font-label-md text-label-md" id="toast">
+</div>
+<script>
+    (function () {
+      const fontSteps = [
+        { label: "18 号 · 标准", cls: "font-body-sm text-body-sm" },
+        { label: "20 号 · 偏大", cls: "font-body-md text-body-md" },
+        { label: "24 号 · 超大", cls: "font-body-lg text-body-lg" }
+      ];
+      let currentFontIndex = 1;
+      const fontLabel = document.getElementById("font-size-label");
+      const fontPreview = document.getElementById("font-preview-text");
+
+      function updateFontDisplay() {
+        const step = fontSteps[currentFontIndex];
+        fontLabel.textContent = step.label;
+        fontPreview.className = step.cls + " text-on-surface";
+      }
+
+      document.getElementById("font-decrease").addEventListener("click", function () {
+        if (currentFontIndex > 0) {
+          currentFontIndex--;
+          updateFontDisplay();
+        }
+      });
+
+      document.getElementById("font-increase").addEventListener("click", function () {
+        if (currentFontIndex < fontSteps.length - 1) {
+          currentFontIndex++;
+          updateFontDisplay();
+        }
+      });
+
+      function setupSegmentedGroup(selector) {
+        const buttons = document.querySelectorAll(selector);
+        buttons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            buttons.forEach(function (other) {
+              other.setAttribute("data-active", "false");
+              other.className = selector.replace(".", "") + " min-h-[56px] rounded-xl bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center border border-outline-variant active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container";
+            });
+            btn.setAttribute("data-active", "true");
+            btn.className = selector.replace(".", "") + " min-h-[56px] rounded-xl bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center active:translate-y-[2px] transition-transform duration-150 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-primary-container";
+          });
+        });
+      }
+
+      setupSegmentedGroup(".speed-option");
+      setupSegmentedGroup(".orb-option");
+
+      document.querySelectorAll(".a11y-switch").forEach(function (sw) {
+        sw.addEventListener("click", function () {
+          const isChecked = sw.getAttribute("aria-checked") === "true";
+          const nextState = !isChecked;
+          sw.setAttribute("aria-checked", String(nextState));
+          const label = sw.querySelector(".switch-label");
+          const track = sw.querySelector(".switch-track");
+          const thumb = sw.querySelector(".switch-thumb");
+          if (nextState) {
+            label.textContent = "开";
+            label.className = "switch-label font-label-md text-label-md text-primary";
+            track.className = "switch-track w-14 h-8 rounded-full bg-primary-container border border-primary-container flex items-center p-1 transition-colors duration-150";
+            thumb.className = "switch-thumb w-6 h-6 rounded-full bg-on-primary translate-x-6 transition-transform duration-150";
+          } else {
+            label.textContent = "关";
+            label.className = "switch-label font-label-md text-label-md text-on-surface-variant";
+            track.className = "switch-track w-14 h-8 rounded-full bg-surface-container-highest border border-outline flex items-center p-1 transition-colors duration-150";
+            thumb.className = "switch-thumb w-6 h-6 rounded-full bg-on-surface-variant transition-transform duration-150";
+          }
+        });
+      });
+
+      const toast = document.getElementById("toast");
+      let toastTimer = null;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.remove("hidden");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.add("hidden");
+        }, 2000);
+      }
+
+      document.getElementById("read-aloud-btn").addEventListener("click", function () {
+        showToast("正在为您朗读当前页面");
+      });
+
+      document.getElementById("audition-btn").addEventListener("click", function () {
+        showToast("正在试听当前朗读速度");
+      });
+
+      const modal = document.getElementById("reset-modal");
+      document.getElementById("reset-btn").addEventListener("click", function () {
+        modal.classList.remove("hidden");
+      });
+      document.getElementById("modal-cancel").addEventListener("click", function () {
+        modal.classList.add("hidden");
+      });
+      document.getElementById("modal-confirm").addEventListener("click", function () {
+        modal.classList.add("hidden");
+        currentFontIndex = 1;
+        updateFontDisplay();
+        showToast("已恢复默认设置");
+      });
+    })();
+  </script>
+</body></html>

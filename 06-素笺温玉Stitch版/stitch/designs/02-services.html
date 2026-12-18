@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>智渡 · 办事</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-low": "#f7f3eb",
+            "secondary-fixed": "#cee9dc",
+            "on-secondary-fixed-variant": "#344b42",
+            "surface-container-high": "#ece8e0",
+            "on-primary-fixed-variant": "#06513e",
+            "secondary-fixed-dim": "#b2ccc0",
+            "inverse-on-surface": "#f4f0e8",
+            "outline-variant": "#bfc9c3",
+            "inverse-surface": "#31302b",
+            "surface-container-lowest": "#ffffff",
+            "surface-variant": "#e6e2da",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#93d4ba",
+            "primary-container": "#1b5e4a",
+            "primary-fixed": "#aef0d6",
+            "background": "#fdf9f1",
+            "on-primary-container": "#94d5bc",
+            "primary-fixed-dim": "#93d4ba",
+            "outline": "#707974",
+            "on-primary-fixed": "#002117",
+            "on-surface": "#1c1c17",
+            "on-error-container": "#93000a",
+            "surface-tint": "#286955",
+            "on-background": "#1c1c17",
+            "tertiary-fixed-dim": "#ffb4a8",
+            "surface": "#fdf9f1",
+            "primary": "#004534",
+            "on-secondary": "#ffffff",
+            "tertiary": "#79130a",
+            "on-tertiary": "#ffffff",
+            "on-surface-variant": "#404944",
+            "surface-container": "#f1ede5",
+            "secondary": "#4c6359",
+            "on-primary": "#ffffff",
+            "on-error": "#ffffff",
+            "secondary-container": "#cee9dc",
+            "tertiary-container": "#9a2b1e",
+            "surface-dim": "#dddad2",
+            "surface-container-highest": "#e6e2da",
+            "on-secondary-fixed": "#082018",
+            "on-tertiary-container": "#ffb5aa",
+            "on-tertiary-fixed": "#410000",
+            "tertiary-fixed": "#ffdad4",
+            "on-tertiary-fixed-variant": "#881e13",
+            "surface-bright": "#fdf9f1",
+            "error": "#ba1a1a",
+            "on-secondary-container": "#52695f"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.375rem",
+            "space-lg": "1.5rem",
+            "margin": "1.25rem",
+            "space-sm": "0.75rem",
+            "space-xl": "2rem",
+            "gutter": "1rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "body-lg": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "label-md": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "headline-lg": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "body-md": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "headline-sm": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "label-lg": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "label-sm": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "headline-md": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"],
+            "body-sm": ["\"Noto Sans SC\"", "\"Noto Sans\"", "sans-serif"]
+          },
+          "fontSize": {
+            "body-lg": ["24px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "label-md": ["18px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "body-md": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "1.45", "fontWeight": "650" }],
+            "label-lg": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "label-sm": ["17px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "1.35", "fontWeight": "700" }],
+            "body-sm": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    .icon-filled {
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm">
+<div class="flex justify-between items-center w-full px-margin py-space-sm">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-3xl">spa</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">办事</h1>
+</div>
+<button aria-label="读给我听" class="min-h-[52px] px-4 py-2 rounded-full bg-surface-container-high text-primary border border-outline-variant flex items-center gap-2 font-label-md text-label-md hover:bg-surface-variant active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" id="read-aloud-btn" type="button">
+<span class="material-symbols-outlined text-2xl">volume_up</span>
+<span>读给我听</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-2xl mx-auto px-margin pt-space-sm pb-28 space-y-space-lg">
+<!-- 分组一：日常高频 -->
+<section aria-labelledby="section-daily-title" class="space-y-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface-variant px-1" id="section-daily-title">日常高频</h2>
+<!-- 顶部通栏主推大卡片：医院挂号 -->
+<button class="w-full text-left bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md min-h-[96px] flex items-center justify-between gap-4 hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" type="button">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-3xl icon-filled">local_hospital</span>
+</div>
+<div class="space-y-1">
+<div class="font-headline-sm text-headline-sm text-on-surface">医院挂号</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">渡伯陪您一步步挂，最后由您确认</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-3xl shrink-0">chevron_right</span>
+</button>
+<!-- 下方双列大卡片：出门叫车 & 查养老金 -->
+<div class="grid grid-cols-2 gap-gutter">
+<button class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md min-h-[124px] flex flex-col justify-between items-start text-left hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" type="button">
+<div class="w-12 h-12 rounded-xl bg-secondary-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">directions_car</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-3">出门叫车</span>
+</button>
+<button class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md min-h-[124px] flex flex-col justify-between items-start text-left hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" type="button">
+<div class="w-12 h-12 rounded-xl bg-secondary-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">menu_book</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-3">查养老金</span>
+</button>
+</div>
+</section>
+<!-- 分组二：安全与急救 -->
+<section aria-labelledby="section-safety-title" class="space-y-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface-variant px-1" id="section-safety-title">安全与急救</h2>
+<div class="grid grid-cols-2 gap-gutter">
+<!-- 左侧：防骗练习 -->
+<button class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md min-h-[148px] flex flex-col justify-between items-start text-left hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" type="button">
+<div class="w-full flex items-start justify-between gap-2">
+<div class="w-12 h-12 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-3xl icon-filled">shield</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shrink-0">练一练</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-3">防骗练习</span>
+</button>
+<!-- 右侧：手机急救 -->
+<button class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-md min-h-[148px] flex flex-col justify-between items-start text-left hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" type="button">
+<div class="w-12 h-12 rounded-xl bg-secondary-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">phonelink_setup</span>
+</div>
+<div class="mt-3 space-y-0.5">
+<div class="font-headline-sm text-headline-sm text-on-surface">手机急救</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">查网络、声音和读屏</p>
+</div>
+</button>
+</div>
+</section>
+<!-- 分组三：动手学一学 -->
+<section aria-labelledby="section-learn-title" class="space-y-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface-variant px-1" id="section-learn-title">动手学一学</h2>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl divide-y divide-outline-variant overflow-hidden">
+<button class="w-full min-h-[68px] px-space-md py-space-sm flex items-center justify-between gap-4 text-left hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" type="button">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">kitchen</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">用家电 · 按键练习</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">chevron_right</span>
+</button>
+<button class="w-full min-h-[68px] px-space-md py-space-sm flex items-center justify-between gap-4 text-left hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" type="button">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">touch_app</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">教我操作 · 识屏引路</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">chevron_right</span>
+</button>
+<button class="w-full min-h-[68px] px-space-md py-space-sm flex items-center justify-between gap-4 text-left hover:bg-surface-container-low active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" type="button">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">history_edu</span>
+<span class="font-body-md text-body-md font-semibold text-on-surface">学过的 · 家人教程</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- 搜索按钮：通栏实体质感次级按钮 -->
+<section class="pt-space-xs">
+<button class="w-full min-h-[64px] bg-surface-container-high text-on-surface border border-outline-variant border-b-4 border-b-outline rounded-xl px-space-md flex items-center justify-center gap-3 font-label-lg text-label-lg hover:bg-surface-variant active:translate-y-[2px] transition-transform duration-150 focus:outline-none focus:ring-4 focus:ring-primary-container" type="button">
+<span class="material-symbols-outlined text-primary text-3xl">search</span>
+<span>打字找一找</span>
+</button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav aria-label="主导航" class="fixed bottom-0 left-0 w-full z-50 h-[78px] bg-surface-container-low flex justify-around items-center px-margin py-space-xs shadow-[0_-2px_10px_rgba(28,28,23,0.05)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 min-h-[56px] rounded-xl hover:bg-surface-container active:translate-y-[2px] transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-2xl">chat_bubble</span>
+<span class="font-label-md text-label-md mt-0.5">对话</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-5 py-1.5 min-h-[56px] active:translate-y-[2px] transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-2xl icon-filled">assignment</span>
+<span class="font-label-md text-label-md mt-0.5">办事</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1.5 min-h-[56px] rounded-xl hover:bg-surface-container active:translate-y-[2px] transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="font-label-md text-label-md mt-0.5">我的</span>
+</a>
+</nav>
+<script>
+    const readBtn = document.getElementById('read-aloud-btn');
+    let isReading = false;
+    readBtn.addEventListener('click', () => {
+      isReading = !isReading;
+      const label = readBtn.querySelector('span:last-child');
+      if (isReading) {
+        readBtn.classList.remove('bg-surface-container-high', 'text-primary');
+        readBtn.classList.add('bg-primary', 'text-on-primary');
+        label.textContent = '正在朗读';
+      } else {
+        readBtn.classList.remove('bg-primary', 'text-on-primary');
+        readBtn.classList.add('bg-surface-container-high', 'text-primary');
+        label.textContent = '读给我听';
+      }
+    });
+  </script>
+</body></html>
